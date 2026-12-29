@@ -139,36 +139,76 @@
         16
       ],
       "theme": "garden",
-      "mapBackground": "bg_garden_map",
-      "playBackground": "bg_garden_play",
-      "island": "island_garden",
-      "islandAspect": 0.972,
+      "mapBackground": "bg_cloud_map",
+      "playBackground": "bg_cloud_play",
+      "island": "island_cloud",
+      "islandAspect": 1.094,
       "stones": [
         [
-          0.218,
-          0.517
+          0.29,
+          0.6
         ],
         [
-          0.351,
-          0.558
+          0.375,
+          0.655
         ],
         [
-          0.506,
-          0.53
+          0.465,
+          0.65
         ],
         [
-          0.637,
-          0.493
+          0.545,
+          0.635
         ],
         [
-          0.795,
-          0.493
+          0.625,
+          0.615
         ]
       ],
       "racer": {
         "startSpeed": 360,
         "speedUp": 7,
         "maxSpeed": 950
+      }
+    },
+    {
+      "id": "outbreak",
+      "name": "Outbreak City",
+      "label": "Island 5 · Levels 16–16",
+      "levels": [
+        17
+      ],
+      "theme": "garden",
+      "mapBackground": "bg_outbreak_map",
+      "playBackground": "bg_outbreak_map",
+      "island": "island_outbreak",
+      "islandAspect": 1.828,
+      "stones": [
+        [
+          0.19,
+          0.7
+        ],
+        [
+          0.33,
+          0.826
+        ],
+        [
+          0.5,
+          0.757
+        ],
+        [
+          0.69,
+          0.826
+        ],
+        [
+          0.845,
+          0.7
+        ]
+      ],
+      "racer": {
+        "startSpeed": 380,
+        "speedUp": 7,
+        "maxSpeed": 1000
       }
     }
   ]
