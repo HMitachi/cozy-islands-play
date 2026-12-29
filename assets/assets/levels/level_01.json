@@ -2,8 +2,8 @@
   "id": 1,
   "world": "garden",
   "mechanic": "sort",
-  "title": "Sort the petals",
-  "instruction": "Get one colour in each jar. Tap a jar, then tap where it should go.",
+  "title": "Sort the potions",
+  "instruction": "Sort until each bottle holds only one colour. Tap a bottle, then tap where to pour.",
   "icon": "flower_pink",
   "params": {
     "capacity": 3,
@@ -30,12 +30,18 @@
         "pink"
       ],
       []
-    ]
+    ],
+    "liquid": true,
+    "colors": {
+      "pink": "#FF6FA8",
+      "yellow": "#FFD23F",
+      "purple": "#9B6BFF"
+    }
   },
   "scoring": {
-    "bestMoves": 9,
-    "threeStarMoves": 11,
-    "twoStarMoves": 16
+    "bestMoves": 7,
+    "threeStarMoves": 9,
+    "twoStarMoves": 14
   },
   "reward": {
     "coins": 50,

@@ -2,21 +2,31 @@
   "id": 3,
   "world": "garden",
   "mechanic": "pop",
-  "title": "Pop the bubbles",
-  "instruction": "Pop 20 happy bubbles in 30 seconds. Avoid the storm clouds!",
-  "icon": "bubble_empty",
+  "title": "It's raining money",
+  "instruction": "Grab 150 coins in 30 seconds. Diamonds are worth more. Avoid the storm clouds!",
+  "icon": "icon_coin",
   "params": {
-    "goal": 20,
+    "goal": 150,
     "seconds": 30,
+    "direction": "down",
     "shell": "bubble_empty",
     "good": [
-      "flower_purple",
       "icon_coin",
-      "icon_sunflower_pot",
-      "flower_yellow",
-      "flower_pink"
+      "icon_coin",
+      "icon_coin",
+      "gem_blue"
     ],
+    "amounts": [
+      2,
+      5,
+      10
+    ],
+    "worth": {
+      "icon_coin": 1,
+      "gem_blue": 5
+    },
     "bad": "bubble_grumpy",
+    "badPenalty": 15,
     "spawnPerSecond": 1.4,
     "badChance": 0.25
   },

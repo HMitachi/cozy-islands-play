@@ -42,11 +42,10 @@
     {
       "id": "starlight",
       "name": "Starlight Planet",
-      "label": "Island 2 · Levels 6–10",
+      "label": "Island 2 · Levels 6–9",
       "levels": [
         6,
         7,
-        8,
         9,
         10
       ],
@@ -81,7 +80,7 @@
     {
       "id": "island3",
       "name": "Cozy Garden Island",
-      "label": "Island 3 · Levels 11–15",
+      "label": "Island 3 · Levels 10–14",
       "levels": [
         11,
         12,

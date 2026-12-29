@@ -2,15 +2,16 @@
   "id": 12,
   "world": "island3",
   "mechanic": "maze",
-  "title": "Firefly maze",
-  "instruction": "Drag the firefly through the hedges to the sunflower.",
+  "title": "Lost Pigu",
+  "instruction": "Help Pigu find his way home through the hedges.",
   "icon": "icon_sunflower_pot",
   "params": {
     "rows": 11,
     "cols": 8,
     "seed": 11,
     "goalItem": "icon_sunflower_pot",
-    "branchiness": 0.55
+    "branchiness": 0.55,
+    "walker": "mascot_smug"
   },
   "scoring": {},
   "reward": {

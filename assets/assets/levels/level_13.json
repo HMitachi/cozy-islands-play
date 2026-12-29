@@ -7,7 +7,7 @@
   "icon": "flower_yellow",
   "params": {
     "size": 3,
-    "picture": "bg_garden_play",
+    "picture": "island_garden",
     "cropX": 0,
     "cropY": 0,
     "seed": 5

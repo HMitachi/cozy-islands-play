@@ -2,8 +2,8 @@
   "id": 4,
   "world": "garden",
   "mechanic": "rotate",
-  "title": "Water the pond",
-  "instruction": "Tap tiles to turn them until the stream reaches the pond.",
+  "title": "Thirsty Pigu",
+  "instruction": "Turn the tiles so the stream reaches thirsty Pigu's pond.",
   "icon": "tile_spring",
   "params": {
     "size": 3,
@@ -73,7 +73,9 @@
     "fixed": [
       "source",
       "target"
-    ]
+    ],
+    "drinker": "mascot_smug",
+    "drinkerHappy": "mascot_smug"
   },
   "scoring": {
     "bestMoves": 3,

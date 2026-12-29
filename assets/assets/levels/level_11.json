@@ -3,7 +3,7 @@
   "world": "island3",
   "mechanic": "lightsout",
   "title": "Light all lanterns",
-  "instruction": "Each tap switches a lantern and its neighbours. Light them all!",
+  "instruction": "Each tap switches the lantern and its neighbours ON or OFF. Light them all!",
   "icon": "lantern_gold",
   "params": {
     "size": 3,

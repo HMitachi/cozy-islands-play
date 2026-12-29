@@ -3,7 +3,7 @@
   "world": "starlight",
   "mechanic": "oddone",
   "title": "Odd one out",
-  "instruction": "Tap the one that's different.",
+  "instruction": "Tap the one that's different, or the one that doesn't belong.",
   "icon": "flower_purple",
   "params": {
     "rounds": [
@@ -13,19 +13,27 @@
       },
       {
         "size": 3,
+        "diff": "group",
+        "group": "flowers"
+      },
+      {
+        "size": 3,
         "diff": "rotate"
       },
       {
         "size": 4,
-        "diff": "color"
-      },
-      {
-        "size": 4,
-        "diff": "size"
+        "diff": "group",
+        "group": "gems",
+        "oddFrom": "stars"
       },
       {
         "size": 4,
         "diff": "flip"
+      },
+      {
+        "size": 4,
+        "diff": "group",
+        "group": "lanterns"
       }
     ],
     "items": [
@@ -45,7 +53,46 @@
         "lantern_blue",
         "lantern_green"
       ]
-    ]
+    ],
+    "groups": {
+      "flowers": {
+        "label": "flowers",
+        "items": [
+          "flower_pink",
+          "flower_yellow",
+          "flower_purple",
+          "flower_orange"
+        ]
+      },
+      "gems": {
+        "label": "gems",
+        "items": [
+          "gem_red",
+          "gem_blue",
+          "gem_green",
+          "gem_gold"
+        ]
+      },
+      "lanterns": {
+        "label": "lanterns",
+        "items": [
+          "lantern_gold",
+          "lantern_pink",
+          "lantern_blue",
+          "lantern_green"
+        ]
+      },
+      "stars": {
+        "label": "stars",
+        "items": [
+          "startoken_gold",
+          "startoken_pink",
+          "startoken_cyan",
+          "startoken_violet",
+          "startoken_orange"
+        ]
+      }
+    }
   },
   "scoring": {},
   "reward": {

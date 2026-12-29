@@ -3,7 +3,7 @@
   "world": "starlight",
   "mechanic": "untangle",
   "title": "Untangle the stars",
-  "instruction": "Drag the stars so no lines cross.",
+  "instruction": "Drag the stars so no lines cross each other.",
   "icon": "startoken_violet",
   "params": {
     "count": 7,
@@ -52,7 +52,7 @@
       "startoken_violet",
       "startoken_orange"
     ],
-    "seed": 4,
+    "seed": 5,
     "solved": [
       [
         0.5,

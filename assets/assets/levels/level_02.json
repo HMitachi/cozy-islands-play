@@ -2,8 +2,8 @@
   "id": 2,
   "world": "garden",
   "mechanic": "link",
-  "title": "Light the lanterns",
-  "instruction": "Join each pair of matching lanterns. Fill every square.",
+  "title": "Connect the lanterns",
+  "instruction": "Join each pair of matching lanterns, without overlap.",
   "icon": "lantern_gold",
   "params": {
     "size": 4,
