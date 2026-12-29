@@ -1,0 +1,27 @@
+{
+  "id": 8,
+  "world": "starlight",
+  "mechanic": "catch",
+  "title": "Catch the stars",
+  "instruction": "Slide the moon cup to catch 15 stars in 30 seconds. Dodge comets!",
+  "icon": "startoken_cyan",
+  "params": {
+    "goal": 15,
+    "seconds": 30,
+    "spawnPerSecond": 1.6,
+    "badChance": 0.22,
+    "good": [
+      "startoken_gold",
+      "startoken_pink",
+      "startoken_cyan",
+      "startoken_violet",
+      "gem_blue",
+      "gem_gold"
+    ],
+    "bad": "comet_bad"
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 80
+  }
+}

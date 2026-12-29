@@ -1,0 +1,61 @@
+{
+  "id": 6,
+  "world": "starlight",
+  "mechanic": "untangle",
+  "title": "Untangle the stars",
+  "instruction": "Drag the stars so no lines cross.",
+  "icon": "startoken_violet",
+  "params": {
+    "count": 7,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "pieces": [
+      "startoken_gold",
+      "startoken_pink",
+      "startoken_cyan",
+      "startoken_violet",
+      "startoken_orange"
+    ],
+    "seed": 4
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 80
+  }
+}

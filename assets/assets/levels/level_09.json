@@ -1,0 +1,27 @@
+{
+  "id": 9,
+  "world": "starlight",
+  "mechanic": "simon",
+  "title": "Star song",
+  "instruction": "Listen to the stars, then tap them in the same order.",
+  "icon": "startoken_pink",
+  "params": {
+    "pieces": [
+      "startoken_gold",
+      "startoken_pink",
+      "startoken_cyan",
+      "startoken_violet"
+    ],
+    "rounds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "seed": 3
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 80
+  }
+}

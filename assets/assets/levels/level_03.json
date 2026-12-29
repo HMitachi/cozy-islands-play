@@ -1,0 +1,27 @@
+{
+  "id": 3,
+  "world": "garden",
+  "mechanic": "pop",
+  "title": "Pop the bubbles",
+  "instruction": "Pop 20 happy bubbles in 30 seconds. Avoid the storm clouds!",
+  "icon": "bubble_empty",
+  "params": {
+    "goal": 20,
+    "seconds": 30,
+    "shell": "bubble_empty",
+    "good": [
+      "flower_purple",
+      "icon_coin",
+      "icon_sunflower_pot",
+      "flower_yellow",
+      "flower_pink"
+    ],
+    "bad": "bubble_grumpy",
+    "spawnPerSecond": 1.4,
+    "badChance": 0.25
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 50
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": 2,
+  "world": "garden",
+  "mechanic": "link",
+  "title": "Light the lanterns",
+  "instruction": "Join each pair of matching lanterns. Fill every square.",
+  "icon": "lantern_gold",
+  "params": {
+    "size": 4,
+    "pairs": [
+      {
+        "piece": "lantern_gold",
+        "color": "#FFC54D",
+        "a": [
+          0,
+          0
+        ],
+        "b": [
+          2,
+          1
+        ]
+      },
+      {
+        "piece": "lantern_pink",
+        "color": "#FF7FB0",
+        "a": [
+          0,
+          3
+        ],
+        "b": [
+          3,
+          2
+        ]
+      },
+      {
+        "piece": "lantern_blue",
+        "color": "#6EC8FF",
+        "a": [
+          1,
+          1
+        ],
+        "b": [
+          3,
+          1
+        ]
+      }
+    ]
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 50
+  }
+}

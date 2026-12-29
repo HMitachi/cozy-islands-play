@@ -1,0 +1,86 @@
+{
+  "id": 4,
+  "world": "garden",
+  "mechanic": "rotate",
+  "title": "Water the pond",
+  "instruction": "Tap tiles to turn them until the stream reaches the pond.",
+  "icon": "tile_spring",
+  "params": {
+    "size": 3,
+    "tileset": {
+      "straight": "tile_stream_straight",
+      "curve": "tile_stream_curve",
+      "t": "tile_stream_t",
+      "source": "tile_spring",
+      "target": "tile_pond"
+    },
+    "tiles": [
+      [
+        {
+          "t": "source",
+          "r": 0,
+          "solved": 0
+        },
+        {
+          "t": "t",
+          "r": 1
+        },
+        {
+          "t": "curve",
+          "r": 3
+        }
+      ],
+      [
+        {
+          "t": "straight",
+          "r": 0,
+          "solved": 1
+        },
+        {
+          "t": "curve",
+          "r": 0
+        },
+        {
+          "t": "straight",
+          "r": 0
+        }
+      ],
+      [
+        {
+          "t": "curve",
+          "r": 1,
+          "solved": 2
+        },
+        {
+          "t": "straight",
+          "r": 1,
+          "solved": 0
+        },
+        {
+          "t": "target",
+          "r": 0,
+          "solved": 0
+        }
+      ]
+    ],
+    "openings": {
+      "straight": "WE",
+      "curve": "WS",
+      "t": "WES",
+      "source": "S",
+      "target": "W"
+    },
+    "fixed": [
+      "source",
+      "target"
+    ]
+  },
+  "scoring": {
+    "bestMoves": 3,
+    "threeStarMoves": 6,
+    "twoStarMoves": 13
+  },
+  "reward": {
+    "coins": 50
+  }
+}

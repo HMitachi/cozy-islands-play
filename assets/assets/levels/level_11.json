@@ -1,0 +1,54 @@
+{
+  "id": 11,
+  "world": "island3",
+  "mechanic": "oddone",
+  "title": "Odd one out",
+  "instruction": "Tap the one that's different.",
+  "icon": "flower_purple",
+  "params": {
+    "rounds": [
+      {
+        "size": 3,
+        "diff": "color"
+      },
+      {
+        "size": 3,
+        "diff": "rotate"
+      },
+      {
+        "size": 4,
+        "diff": "color"
+      },
+      {
+        "size": 4,
+        "diff": "size"
+      },
+      {
+        "size": 4,
+        "diff": "flip"
+      }
+    ],
+    "items": [
+      [
+        "flower_pink",
+        "flower_purple"
+      ],
+      [
+        "flower_yellow",
+        "flower_orange"
+      ],
+      [
+        "lantern_gold",
+        "lantern_pink"
+      ],
+      [
+        "lantern_blue",
+        "lantern_green"
+      ]
+    ]
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 60
+  }
+}

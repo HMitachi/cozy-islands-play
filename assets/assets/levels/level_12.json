@@ -1,0 +1,34 @@
+{
+  "id": 12,
+  "world": "island3",
+  "mechanic": "lightsout",
+  "title": "Light all lanterns",
+  "instruction": "Each tap switches a lantern and its neighbours. Light them all!",
+  "icon": "lantern_gold",
+  "params": {
+    "size": 3,
+    "piece": "lantern_gold",
+    "scramble": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "scoring": {
+    "bestMoves": 3,
+    "threeStarMoves": 5,
+    "twoStarMoves": 12
+  },
+  "reward": {
+    "coins": 60
+  }
+}

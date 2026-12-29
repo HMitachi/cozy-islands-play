@@ -1,0 +1,45 @@
+{
+  "id": 1,
+  "world": "garden",
+  "mechanic": "sort",
+  "title": "Sort the petals",
+  "instruction": "Get one colour in each jar. Tap a jar, then tap where it should go.",
+  "icon": "flower_pink",
+  "params": {
+    "capacity": 3,
+    "vessel": "jar_glass",
+    "pieces": {
+      "pink": "flower_pink",
+      "yellow": "flower_yellow",
+      "purple": "flower_purple"
+    },
+    "vessels": [
+      [
+        "pink",
+        "yellow",
+        "purple"
+      ],
+      [
+        "yellow",
+        "pink",
+        "purple"
+      ],
+      [
+        "purple",
+        "yellow",
+        "pink"
+      ],
+      []
+    ]
+  },
+  "scoring": {
+    "bestMoves": 9,
+    "threeStarMoves": 11,
+    "twoStarMoves": 16
+  },
+  "reward": {
+    "coins": 50,
+    "item": "icon_sunflower_pot",
+    "itemName": "Sunflower"
+  }
+}

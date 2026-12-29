@@ -1,0 +1,158 @@
+{
+  "worlds": [
+    {
+      "id": "garden",
+      "name": "Cozy Garden Island",
+      "label": "Island 1 · Levels 1–5",
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "theme": "garden",
+      "mapBackground": "bg_garden_map",
+      "playBackground": "bg_garden_play",
+      "island": "island_garden",
+      "islandAspect": 0.972,
+      "stones": [
+        [
+          0.218,
+          0.517
+        ],
+        [
+          0.351,
+          0.558
+        ],
+        [
+          0.506,
+          0.53
+        ],
+        [
+          0.637,
+          0.493
+        ],
+        [
+          0.795,
+          0.493
+        ]
+      ]
+    },
+    {
+      "id": "starlight",
+      "name": "Starlight Planet",
+      "label": "Island 2 · Levels 6–10",
+      "levels": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "theme": "starlight",
+      "mapBackground": "bg_starlight_map",
+      "playBackground": "bg_starlight_play",
+      "island": "planet_starlight",
+      "islandAspect": 1.009,
+      "stones": [
+        [
+          0.221,
+          0.471
+        ],
+        [
+          0.367,
+          0.508
+        ],
+        [
+          0.507,
+          0.456
+        ],
+        [
+          0.621,
+          0.392
+        ],
+        [
+          0.769,
+          0.386
+        ]
+      ]
+    },
+    {
+      "id": "island3",
+      "name": "Cozy Garden Island",
+      "label": "Island 3 · Levels 11–15",
+      "levels": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "theme": "garden",
+      "mapBackground": "bg_garden_map",
+      "playBackground": "bg_garden_play",
+      "island": "island_garden",
+      "islandAspect": 0.972,
+      "stones": [
+        [
+          0.218,
+          0.517
+        ],
+        [
+          0.351,
+          0.558
+        ],
+        [
+          0.506,
+          0.53
+        ],
+        [
+          0.637,
+          0.493
+        ],
+        [
+          0.795,
+          0.493
+        ]
+      ],
+      "note": "Placeholder look: reuses the garden art until Island 3 gets its own theme."
+    },
+    {
+      "id": "island4",
+      "name": "Starlight Planet",
+      "label": "Island 4 · Level 16 (more soon)",
+      "levels": [
+        16
+      ],
+      "theme": "starlight",
+      "mapBackground": "bg_starlight_map",
+      "playBackground": "bg_starlight_play",
+      "island": "planet_starlight",
+      "islandAspect": 1.009,
+      "stones": [
+        [
+          0.221,
+          0.471
+        ],
+        [
+          0.367,
+          0.508
+        ],
+        [
+          0.507,
+          0.456
+        ],
+        [
+          0.621,
+          0.392
+        ],
+        [
+          0.769,
+          0.386
+        ]
+      ],
+      "note": "Placeholder look: reuses the starlight art."
+    }
+  ]
+}

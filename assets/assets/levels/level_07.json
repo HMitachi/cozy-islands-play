@@ -1,0 +1,110 @@
+{
+  "id": 7,
+  "world": "starlight",
+  "mechanic": "dots",
+  "title": "Connect the dots",
+  "instruction": "Tap the stars in number order to draw a picture.",
+  "icon": "startoken_gold",
+  "params": {
+    "shapes": [
+      {
+        "name": "The Kite",
+        "close": true,
+        "points": [
+          [
+            0.5,
+            0.12
+          ],
+          [
+            0.8,
+            0.42
+          ],
+          [
+            0.5,
+            0.74
+          ],
+          [
+            0.2,
+            0.42
+          ]
+        ]
+      },
+      {
+        "name": "The Rabbit",
+        "close": true,
+        "points": [
+          [
+            0.36,
+            0.1
+          ],
+          [
+            0.42,
+            0.36
+          ],
+          [
+            0.28,
+            0.56
+          ],
+          [
+            0.38,
+            0.82
+          ],
+          [
+            0.7,
+            0.82
+          ],
+          [
+            0.76,
+            0.56
+          ],
+          [
+            0.6,
+            0.4
+          ],
+          [
+            0.58,
+            0.12
+          ]
+        ]
+      },
+      {
+        "name": "The Big Dipper",
+        "close": false,
+        "points": [
+          [
+            0.1,
+            0.3
+          ],
+          [
+            0.27,
+            0.26
+          ],
+          [
+            0.42,
+            0.35
+          ],
+          [
+            0.55,
+            0.47
+          ],
+          [
+            0.57,
+            0.72
+          ],
+          [
+            0.85,
+            0.74
+          ],
+          [
+            0.88,
+            0.48
+          ]
+        ]
+      }
+    ]
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 80
+  }
+}

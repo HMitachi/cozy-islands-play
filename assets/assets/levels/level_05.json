@@ -1,0 +1,25 @@
+{
+  "id": 5,
+  "world": "garden",
+  "mechanic": "memory",
+  "title": "Match the seeds",
+  "instruction": "Flip two cards to find all 6 pairs.",
+  "icon": "card_back_garden",
+  "params": {
+    "cols": 4,
+    "rows": 3,
+    "back": "card_back_garden",
+    "faces": [
+      "card_seed_1",
+      "card_seed_2",
+      "card_seed_3",
+      "card_seed_4",
+      "card_seed_5",
+      "card_seed_6"
+    ]
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 50
+  }
+}
