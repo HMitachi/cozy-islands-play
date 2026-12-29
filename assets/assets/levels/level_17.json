@@ -3,7 +3,7 @@
   "world": "outbreak",
   "mechanic": "outbreak",
   "title": "Hospital escape",
-  "instruction": "Find the key card and reach the helicopter on the roof. Aim for the head!",
+  "instruction": "Walk with the stick and tap Fire to shoot. Follow the arrow to the key card, the exit and the helicopter. Aim at the middle for head shots!",
   "icon": "icon_coin",
   "params": {
     "building": "hosp",
@@ -48,8 +48,7 @@
       "brute": 0.1
     },
     "zombieSpeed": 0.6,
-    "walkSpeed": 1.0,
-    "aimSpeed": 1.0
+    "walkSpeed": 1.0
   },
   "scoring": {},
   "reward": {
