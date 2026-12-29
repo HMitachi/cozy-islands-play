@@ -28,7 +28,10 @@
     "bad": "bubble_grumpy",
     "badPenalty": 15,
     "spawnPerSecond": 1.4,
-    "badChance": 0.25
+    "badChance": 0.25,
+    "maxSeconds": 45,
+    "timePerTreasure": 1,
+    "timePerBad": 3
   },
   "scoring": {},
   "reward": {

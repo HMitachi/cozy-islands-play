@@ -25,7 +25,9 @@
       "gem_blue",
       "gem_gold"
     ],
-    "bad": "comet_bad"
+    "bad": "comet_bad",
+    "badChanceMax": 0.55,
+    "badRampSeconds": 40
   },
   "scoring": {},
   "reward": {

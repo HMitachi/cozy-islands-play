@@ -3,7 +3,7 @@
   "world": "island3",
   "mechanic": "match3",
   "title": "Gem match",
-  "instruction": "Swap gems to make rows of three. Collect the gold and blue gems!",
+  "instruction": "Swap gems and animals to make rows of three. Collect the gold gems and the piglets!",
   "icon": "gem_gold",
   "params": {
     "rows": 7,
@@ -11,13 +11,14 @@
     "pieces": [
       "gem_red",
       "gem_blue",
-      "gem_green",
       "gem_gold",
-      "startoken_violet"
+      "animal_pig",
+      "animal_cow",
+      "animal_dog"
     ],
     "targets": {
       "gem_gold": 8,
-      "gem_blue": 8
+      "animal_pig": 8
     },
     "moves": 20,
     "seed": 21

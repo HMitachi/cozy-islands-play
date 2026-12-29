@@ -37,7 +37,12 @@
           0.795,
           0.493
         ]
-      ]
+      ],
+      "racer": {
+        "startSpeed": 300,
+        "speedUp": 5,
+        "maxSpeed": 800
+      }
     },
     {
       "id": "starlight",
@@ -75,7 +80,12 @@
           0.769,
           0.386
         ]
-      ]
+      ],
+      "racer": {
+        "startSpeed": 320,
+        "speedUp": 6,
+        "maxSpeed": 850
+      }
     },
     {
       "id": "island3",
@@ -115,7 +125,12 @@
           0.493
         ]
       ],
-      "note": "Placeholder look: reuses the garden art until Island 3 gets its own theme."
+      "note": "Placeholder look: reuses the garden art until Island 3 gets its own theme.",
+      "racer": {
+        "startSpeed": 340,
+        "speedUp": 6,
+        "maxSpeed": 900
+      }
     }
   ]
 }
