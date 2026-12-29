@@ -3,13 +3,14 @@
   "world": "outbreak",
   "mechanic": "outbreak",
   "title": "Hospital escape",
-  "instruction": "Walk with the stick and tap Fire to shoot. Follow the arrow to the key card, the exit and the helicopter. Aim at the middle for head shots!",
+  "instruction": "Find the 3 cure samples and the key card, then get to the helicopter. Walk with the stick, tap Fire to shoot and aim at the middle for head shots. Follow the arrow!",
   "icon": "icon_coin",
   "params": {
     "building": "hosp",
+    "rescue": "heli",
     "map": [
       "###############################################",
-      "#......#.................#..................p.#",
+      "#......#.................#.....C............p.#",
       "#.P..b.#..b..b..b..b..b..D....................#",
       "#......#.................#....r...r...........#",
       "#..........i..................................#",
@@ -27,8 +28,8 @@
       "#..................#..#..........#....r....#..#",
       "#..#..................#....m.....#.........#..#",
       "#..D.......s.......#..#....................#..#",
-      "#..#..w..........a.#..#..........#.........#..#",
-      "#..#...............#..#.........p#.c.......#..#",
+      "#..#..w..........a.#..#..C.......#.........#..#",
+      "#..#.............C.#..#.........p#.c.......#..#",
       "#..#########.#######..######.########.######..#",
       "#.......h.....................................#",
       "#.............................a...............#",
@@ -41,14 +42,20 @@
     "spawnEvery": 7,
     "maxZombies": 9,
     "startZombies": 3,
-    "ammo": 30,
+    "ammo": 10,
+    "buyBullets": 10,
+    "bulletPrice": 1,
     "mix": {
       "walker": 0.7,
       "runner": 0.2,
       "brute": 0.1
     },
     "zombieSpeed": 0.6,
-    "walkSpeed": 1.0
+    "zombieHunt": 0.45,
+    "walkSpeed": 1.0,
+    "hold": 0,
+    "exitGuards": 4,
+    "exitSupplies": 3
   },
   "scoring": {},
   "reward": {

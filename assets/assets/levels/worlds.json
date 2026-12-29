@@ -174,9 +174,11 @@
     {
       "id": "outbreak",
       "name": "Outbreak City",
-      "label": "Island 5 · Levels 16–16",
+      "label": "Island 5 · Levels 16–18",
       "levels": [
-        17
+        17,
+        18,
+        19
       ],
       "theme": "garden",
       "mapBackground": "bg_outbreak_map",
