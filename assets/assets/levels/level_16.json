@@ -1,0 +1,75 @@
+{
+  "id": 16,
+  "world": "island4",
+  "mechanic": "words",
+  "title": "Word wheel",
+  "instruction": "Slide across the letters to spell words. Each letter once per word!",
+  "icon": "icon_coin",
+  "params": {
+    "coinsPerWord": 5,
+    "rounds": [
+      {
+        "letters": "SEAT",
+        "need": 3,
+        "words": [
+          "SEA",
+          "EAT",
+          "TEA",
+          "SAT",
+          "SET",
+          "ATE",
+          "EAST",
+          "SEAT",
+          "EATS",
+          "TEAS"
+        ]
+      },
+      {
+        "letters": "STONE",
+        "need": 4,
+        "words": [
+          "ONE",
+          "TON",
+          "TOE",
+          "NET",
+          "SET",
+          "SON",
+          "NOT",
+          "TEN",
+          "NOSE",
+          "NOTE",
+          "TONE",
+          "NEST",
+          "SENT",
+          "TOES",
+          "STONE",
+          "NOTES"
+        ]
+      },
+      {
+        "letters": "PLANET",
+        "need": 5,
+        "words": [
+          "ANT",
+          "APE",
+          "NAP",
+          "PAN",
+          "PEN",
+          "PET",
+          "TAN",
+          "LAP",
+          "LEAP",
+          "PALE",
+          "PLAN",
+          "PLANE",
+          "PLANT",
+          "PLANET"
+        ]
+      }
+    ]
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 80
+  }
+}

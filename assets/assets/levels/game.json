@@ -1,5 +1,10 @@
 {
   "game": {
-    "askRating": false
+    "askRating": false,
+    "blocks": {
+      "startSpeed": 1.2,
+      "speedUp": 0.015,
+      "maxSpeed": 6
+    }
   }
 }
