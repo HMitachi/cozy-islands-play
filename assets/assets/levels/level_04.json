@@ -74,8 +74,8 @@
       "source",
       "target"
     ],
-    "drinker": "mascot_smug",
-    "drinkerHappy": "mascot_smug"
+    "drinker": "pigu_thirsty",
+    "drinkerHappy": "pigu_happy"
   },
   "scoring": {
     "bestMoves": 3,

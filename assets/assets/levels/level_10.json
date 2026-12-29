@@ -14,26 +14,30 @@
       {
         "size": 3,
         "diff": "group",
-        "group": "flowers"
+        "group": "animals",
+        "oddFrom": "birds"
       },
       {
         "size": 3,
         "diff": "rotate"
       },
       {
-        "size": 4,
+        "size": 3,
         "diff": "group",
-        "group": "gems",
-        "oddFrom": "stars"
-      },
-      {
-        "size": 4,
-        "diff": "flip"
+        "group": "fruits",
+        "oddFrom": "vegetables"
       },
       {
         "size": 4,
         "diff": "group",
-        "group": "lanterns"
+        "group": "sea",
+        "oddFrom": "animals"
+      },
+      {
+        "size": 4,
+        "diff": "group",
+        "group": "bugs",
+        "oddFrom": "birds"
       }
     ],
     "items": [
@@ -55,41 +59,66 @@
       ]
     ],
     "groups": {
-      "flowers": {
-        "label": "flowers",
+      "animals": {
+        "label": "four-legged animals",
         "items": [
-          "flower_pink",
-          "flower_yellow",
-          "flower_purple",
-          "flower_orange"
+          "odd_cow",
+          "odd_sheep",
+          "odd_horse",
+          "odd_goat",
+          "odd_fox",
+          "odd_bear",
+          "odd_deer",
+          "odd_rabbit"
         ]
       },
-      "gems": {
-        "label": "gems",
+      "birds": {
+        "label": "birds",
         "items": [
-          "gem_red",
-          "gem_blue",
-          "gem_green",
-          "gem_gold"
+          "odd_owl",
+          "odd_duck",
+          "odd_parrot",
+          "odd_robin"
         ]
       },
-      "lanterns": {
-        "label": "lanterns",
+      "sea": {
+        "label": "sea creatures",
         "items": [
-          "lantern_gold",
-          "lantern_pink",
-          "lantern_blue",
-          "lantern_green"
+          "odd_fish",
+          "odd_octopus",
+          "odd_crab",
+          "odd_dolphin"
         ]
       },
-      "stars": {
-        "label": "stars",
+      "fruits": {
+        "label": "fruits",
         "items": [
-          "startoken_gold",
-          "startoken_pink",
-          "startoken_cyan",
-          "startoken_violet",
-          "startoken_orange"
+          "odd_apple",
+          "odd_pear",
+          "odd_cherries",
+          "odd_strawberry",
+          "odd_banana",
+          "odd_grapes",
+          "odd_orange",
+          "odd_watermelon"
+        ]
+      },
+      "vegetables": {
+        "label": "vegetables",
+        "items": [
+          "odd_carrot",
+          "odd_broccoli",
+          "odd_corn",
+          "odd_eggplant"
+        ]
+      },
+      "bugs": {
+        "label": "bugs",
+        "items": [
+          "odd_bee",
+          "odd_butterfly",
+          "odd_ladybug",
+          "odd_dragonfly"
         ]
       }
     }

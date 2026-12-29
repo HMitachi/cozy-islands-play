@@ -11,10 +11,11 @@
     "direction": "down",
     "shell": "bubble_empty",
     "good": [
-      "icon_coin",
-      "icon_coin",
-      "icon_coin",
-      "gem_blue"
+      "money_coins",
+      "money_coins",
+      "money_coins",
+      "money_pouch",
+      "money_diamond"
     ],
     "amounts": [
       2,
@@ -22,8 +23,9 @@
       10
     ],
     "worth": {
-      "icon_coin": 1,
-      "gem_blue": 5
+      "money_coins": 1,
+      "money_pouch": 3,
+      "money_diamond": 5
     },
     "bad": "bubble_grumpy",
     "badPenalty": 15,

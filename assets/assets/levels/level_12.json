@@ -9,9 +9,9 @@
     "rows": 11,
     "cols": 8,
     "seed": 11,
-    "goalItem": "icon_sunflower_pot",
+    "goalItem": "pigu_house",
     "branchiness": 0.55,
-    "walker": "mascot_smug"
+    "walker": "pigu_walk"
   },
   "scoring": {},
   "reward": {
