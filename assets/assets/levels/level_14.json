@@ -1,19 +1,29 @@
 {
   "id": 14,
   "world": "island3",
-  "mechanic": "jigsaw",
-  "title": "Forest jigsaw",
-  "instruction": "Drag the pieces onto the board to finish the picture.",
-  "icon": "flower_yellow",
+  "mechanic": "match3",
+  "title": "Gem match",
+  "instruction": "Swap gems to make rows of three. Collect the gold and blue gems!",
+  "icon": "gem_gold",
   "params": {
-    "size": 3,
-    "picture": "bg_garden_play",
-    "cropX": 0,
-    "cropY": 0,
-    "seed": 5
+    "rows": 7,
+    "cols": 6,
+    "pieces": [
+      "gem_red",
+      "gem_blue",
+      "gem_green",
+      "gem_gold",
+      "startoken_violet"
+    ],
+    "targets": {
+      "gem_gold": 8,
+      "gem_blue": 8
+    },
+    "moves": 20,
+    "seed": 21
   },
   "scoring": {},
   "reward": {
-    "coins": 60
+    "coins": 100
   }
 }

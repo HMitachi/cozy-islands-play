@@ -1,15 +1,16 @@
 {
   "id": 13,
   "world": "island3",
-  "mechanic": "maze",
-  "title": "Firefly maze",
-  "instruction": "Drag the firefly through the hedges to the sunflower.",
-  "icon": "icon_sunflower_pot",
+  "mechanic": "jigsaw",
+  "title": "Forest jigsaw",
+  "instruction": "Drag the pieces onto the board to finish the picture.",
+  "icon": "flower_yellow",
   "params": {
-    "rows": 8,
-    "cols": 6,
-    "seed": 11,
-    "goalItem": "icon_sunflower_pot"
+    "size": 3,
+    "picture": "bg_garden_play",
+    "cropX": 0,
+    "cropY": 0,
+    "seed": 5
   },
   "scoring": {},
   "reward": {

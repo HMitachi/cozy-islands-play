@@ -1,33 +1,18 @@
 {
   "id": 12,
   "world": "island3",
-  "mechanic": "lightsout",
-  "title": "Light all lanterns",
-  "instruction": "Each tap switches a lantern and its neighbours. Light them all!",
-  "icon": "lantern_gold",
+  "mechanic": "maze",
+  "title": "Firefly maze",
+  "instruction": "Drag the firefly through the hedges to the sunflower.",
+  "icon": "icon_sunflower_pot",
   "params": {
-    "size": 3,
-    "piece": "lantern_gold",
-    "scramble": [
-      [
-        1,
-        1
-      ],
-      [
-        0,
-        0
-      ],
-      [
-        2,
-        2
-      ]
-    ]
+    "rows": 11,
+    "cols": 8,
+    "seed": 11,
+    "goalItem": "icon_sunflower_pot",
+    "branchiness": 0.55
   },
-  "scoring": {
-    "bestMoves": 3,
-    "threeStarMoves": 5,
-    "twoStarMoves": 12
-  },
+  "scoring": {},
   "reward": {
     "coins": 60
   }

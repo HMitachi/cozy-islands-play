@@ -1,53 +1,33 @@
 {
   "id": 11,
   "world": "island3",
-  "mechanic": "oddone",
-  "title": "Odd one out",
-  "instruction": "Tap the one that's different.",
-  "icon": "flower_purple",
+  "mechanic": "lightsout",
+  "title": "Light all lanterns",
+  "instruction": "Each tap switches a lantern and its neighbours. Light them all!",
+  "icon": "lantern_gold",
   "params": {
-    "rounds": [
-      {
-        "size": 3,
-        "diff": "color"
-      },
-      {
-        "size": 3,
-        "diff": "rotate"
-      },
-      {
-        "size": 4,
-        "diff": "color"
-      },
-      {
-        "size": 4,
-        "diff": "size"
-      },
-      {
-        "size": 4,
-        "diff": "flip"
-      }
-    ],
-    "items": [
+    "size": 3,
+    "piece": "lantern_gold",
+    "scramble": [
       [
-        "flower_pink",
-        "flower_purple"
+        1,
+        1
       ],
       [
-        "flower_yellow",
-        "flower_orange"
+        0,
+        0
       ],
       [
-        "lantern_gold",
-        "lantern_pink"
-      ],
-      [
-        "lantern_blue",
-        "lantern_green"
+        2,
+        2
       ]
     ]
   },
-  "scoring": {},
+  "scoring": {
+    "bestMoves": 3,
+    "threeStarMoves": 5,
+    "twoStarMoves": 12
+  },
   "reward": {
     "coins": 60
   }

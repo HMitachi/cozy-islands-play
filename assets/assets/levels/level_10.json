@@ -1,23 +1,54 @@
 {
   "id": 10,
   "world": "starlight",
-  "mechanic": "slide",
-  "title": "Sliding picture",
-  "instruction": "Slide the tiles to rebuild the picture.",
-  "icon": "planet_starlight",
+  "mechanic": "oddone",
+  "title": "Odd one out",
+  "instruction": "Tap the one that's different.",
+  "icon": "flower_purple",
   "params": {
-    "size": 3,
-    "picture": "bg_starlight_map",
-    "cropX": 0,
-    "cropY": 0.8,
-    "scrambleMoves": 28,
-    "seed": 9
+    "rounds": [
+      {
+        "size": 3,
+        "diff": "color"
+      },
+      {
+        "size": 3,
+        "diff": "rotate"
+      },
+      {
+        "size": 4,
+        "diff": "color"
+      },
+      {
+        "size": 4,
+        "diff": "size"
+      },
+      {
+        "size": 4,
+        "diff": "flip"
+      }
+    ],
+    "items": [
+      [
+        "flower_pink",
+        "flower_purple"
+      ],
+      [
+        "flower_yellow",
+        "flower_orange"
+      ],
+      [
+        "lantern_gold",
+        "lantern_pink"
+      ],
+      [
+        "lantern_blue",
+        "lantern_green"
+      ]
+    ]
   },
-  "scoring": {
-    "threeStarMoves": 40,
-    "twoStarMoves": 80
-  },
+  "scoring": {},
   "reward": {
-    "coins": 80
+    "coins": 60
   }
 }

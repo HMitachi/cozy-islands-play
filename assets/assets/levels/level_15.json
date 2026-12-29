@@ -1,145 +1,89 @@
 {
   "id": 15,
   "world": "island3",
-  "mechanic": "paint",
-  "title": "Paint the mushroom house",
-  "instruction": "Pick a colour, then tap the areas with its number.",
-  "icon": "flower_orange",
+  "mechanic": "spot",
+  "title": "Spot the difference",
+  "instruction": "The bottom picture has 5 differences. Tap them!",
+  "icon": "flower_pink",
   "params": {
-    "palette": [
-      "#E5484D",
-      "#FFFFFF",
-      "#F3E3C3",
-      "#8A5A3B",
-      "#FFD166",
-      "#6CC24A"
+    "picture": "bg_garden_play",
+    "cropX": 0,
+    "cropY": 0.75,
+    "aspect": 1.35,
+    "decor": [
+      {
+        "item": "lantern_green",
+        "x": 0.5,
+        "y": 0.2,
+        "size": 0.1
+      },
+      {
+        "item": "icon_coin",
+        "x": 0.68,
+        "y": 0.78,
+        "size": 0.08
+      },
+      {
+        "item": "flower_orange",
+        "x": 0.9,
+        "y": 0.88,
+        "size": 0.1
+      },
+      {
+        "item": "flower_purple",
+        "x": 0.08,
+        "y": 0.6,
+        "size": 0.09
+      },
+      {
+        "item": "gem_green",
+        "x": 0.42,
+        "y": 0.9,
+        "size": 0.07
+      }
     ],
-    "regions": [
+    "differences": [
       {
-        "shape": "poly",
-        "colour": 6,
-        "data": [
-          0,
-          0.78,
-          0.25,
-          0.72,
-          0.5,
-          0.76,
-          0.75,
-          0.7,
-          1,
-          0.75,
-          1,
-          1,
-          0,
-          1
-        ],
-        "label": [
-          0.12,
-          0.9
-        ]
+        "kind": "add",
+        "item": "flower_pink",
+        "x": 0.2,
+        "y": 0.82,
+        "size": 0.1
       },
       {
-        "shape": "circle",
-        "colour": 5,
-        "data": [
-          0.82,
-          0.15,
-          0.09
-        ]
+        "kind": "missing",
+        "item": "lantern_gold",
+        "x": 0.82,
+        "y": 0.28,
+        "size": 0.12
       },
       {
-        "shape": "poly",
-        "colour": 3,
-        "data": [
-          0.36,
-          0.46,
-          0.64,
-          0.46,
-          0.67,
-          0.84,
-          0.33,
-          0.84
-        ],
-        "label": [
-          0.39,
-          0.62
-        ]
+        "kind": "swap",
+        "item": "flower_yellow",
+        "item2": "flower_purple",
+        "x": 0.56,
+        "y": 0.66,
+        "size": 0.1
       },
       {
-        "shape": "poly",
-        "colour": 4,
-        "data": [
-          0.44,
-          0.66,
-          0.56,
-          0.66,
-          0.57,
-          0.84,
-          0.43,
-          0.84
-        ]
+        "kind": "grow",
+        "item": "icon_sunflower_pot",
+        "x": 0.33,
+        "y": 0.55,
+        "size": 0.1
       },
       {
-        "shape": "circle",
-        "colour": 5,
-        "data": [
-          0.5,
-          0.575,
-          0.04
-        ]
-      },
-      {
-        "shape": "ellipse",
-        "colour": 1,
-        "data": [
-          0.5,
-          0.37,
-          0.33,
-          0.15
-        ]
-      },
-      {
-        "shape": "circle",
-        "colour": 2,
-        "data": [
-          0.36,
-          0.36,
-          0.045
-        ]
-      },
-      {
-        "shape": "circle",
-        "colour": 2,
-        "data": [
-          0.54,
-          0.29,
-          0.055
-        ]
-      },
-      {
-        "shape": "circle",
-        "colour": 2,
-        "data": [
-          0.67,
-          0.39,
-          0.04
-        ]
-      },
-      {
-        "shape": "ellipse",
-        "colour": 2,
-        "data": [
-          0.24,
-          0.14,
-          0.13,
-          0.055
-        ]
+        "kind": "swap",
+        "item": "lantern_blue",
+        "item2": "lantern_pink",
+        "x": 0.18,
+        "y": 0.25,
+        "size": 0.11
       }
     ]
   },
   "scoring": {},
   "reward": {
-    "coins": 60
+    "coins": 70
   }
 }

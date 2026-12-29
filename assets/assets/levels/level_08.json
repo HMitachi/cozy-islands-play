@@ -1,24 +1,24 @@
 {
   "id": 8,
   "world": "starlight",
-  "mechanic": "catch",
-  "title": "Catch the stars",
-  "instruction": "Slide the moon cup to catch 15 stars in 30 seconds. Dodge comets!",
-  "icon": "startoken_cyan",
+  "mechanic": "simon",
+  "title": "Star song",
+  "instruction": "Listen to the stars, then tap them in the same order.",
+  "icon": "startoken_pink",
   "params": {
-    "goal": 15,
-    "seconds": 30,
-    "spawnPerSecond": 1.6,
-    "badChance": 0.22,
-    "good": [
+    "pieces": [
       "startoken_gold",
       "startoken_pink",
       "startoken_cyan",
-      "startoken_violet",
-      "gem_blue",
-      "gem_gold"
+      "startoken_violet"
     ],
-    "bad": "comet_bad"
+    "rounds": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "seed": 3
   },
   "scoring": {},
   "reward": {
