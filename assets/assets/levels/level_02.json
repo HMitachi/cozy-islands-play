@@ -3,7 +3,7 @@
   "world": "garden",
   "mechanic": "link",
   "title": "Connect the lanterns",
-  "instruction": "Join each pair of matching lanterns, without overlap.",
+  "instruction": "Join each pair of matching lanterns, without overlap & cover all blocks",
   "icon": "lantern_gold",
   "params": {
     "size": 4,

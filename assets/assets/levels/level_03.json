@@ -3,10 +3,10 @@
   "world": "garden",
   "mechanic": "pop",
   "title": "It's raining money",
-  "instruction": "Grab 150 coins in 30 seconds. Diamonds are worth more. Avoid the storm clouds!",
+  "instruction": "Grab the coins before time runs out. Diamonds are worth more. Avoid the storm clouds, whatever their colour!",
   "icon": "icon_coin",
   "params": {
-    "goal": 150,
+    "goal": 140,
     "seconds": 30,
     "direction": "down",
     "shell": "bubble_empty",
@@ -18,9 +18,9 @@
       "money_diamond"
     ],
     "amounts": [
+      1,
       2,
-      5,
-      10
+      5
     ],
     "worth": {
       "money_coins": 1,
@@ -28,40 +28,97 @@
       "money_diamond": 5
     },
     "bad": "bubble_grumpy",
-    "badPenalty": 15,
+    "badPenalty": 25,
     "spawnPerSecond": 1.4,
-    "badChance": 0.25,
-    "maxSeconds": 45,
-    "timePerTreasure": 1,
-    "timePerBad": 3
+    "badChance": 0.3,
+    "maxSeconds": 35,
+    "timePerTreasure": 0.5,
+    "timePerBad": 3,
+    "fallSpeed": 1.0,
+    "bubbleScale": 1.0,
+    "sway": 10,
+    "badLooks": [
+      "bubble_grumpy_black",
+      "bubble_grumpy_white"
+    ]
   },
   "scoring": {},
   "reward": {
     "coins": 50
   },
   "stages": {
-    "count": 6,
+    "count": 10,
     "coins_step": 10,
     "grow": {
       "goal": [
-        25,
-        300
+        5,
+        185
       ],
       "badChance": [
-        0.03,
-        0.4
+        0.0167,
+        0.45
       ],
       "spawnPerSecond": [
         0.1,
         2.2
+      ],
+      "fallSpeed": [
+        0.1,
+        1.9
+      ],
+      "sway": [
+        3,
+        37
       ]
     },
     "at": {
+      "2": {
+        "note": "Faster, smaller bubbles",
+        "bubbleScale": 0.95
+      },
       "3": {
-        "note": "more grumpy clouds"
+        "note": "Red storm clouds join in",
+        "bubbleScale": 0.902,
+        "badLooks": [
+          "bubble_grumpy_black",
+          "bubble_grumpy_white",
+          "bubble_grumpy_red"
+        ]
+      },
+      "4": {
+        "note": "The clock no longer refills",
+        "bubbleScale": 0.857,
+        "timePerTreasure": 0
       },
       "5": {
-        "note": "a bigger goal and busier skies"
+        "note": "Golden storm clouds: look before you tap",
+        "bubbleScale": 0.815,
+        "badLooks": [
+          "bubble_grumpy_black",
+          "bubble_grumpy_white",
+          "bubble_grumpy_red",
+          "bubble_grumpy_gold"
+        ]
+      },
+      "6": {
+        "note": "Bubbles sway wider",
+        "bubbleScale": 0.774
+      },
+      "7": {
+        "note": "More storm clouds",
+        "bubbleScale": 0.735
+      },
+      "8": {
+        "note": "Faster still",
+        "bubbleScale": 0.698
+      },
+      "9": {
+        "note": "Busier skies",
+        "bubbleScale": 0.663
+      },
+      "10": {
+        "note": "The final storm",
+        "bubbleScale": 0.63
       }
     }
   }
