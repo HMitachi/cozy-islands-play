@@ -4,7 +4,7 @@
   "mechanic": "maze",
   "title": "Lost Pigu",
   "instruction": "Help Pigu find his way home through the hedges.",
-  "icon": "icon_sunflower_pot",
+  "icon": "pigu_walk",
   "params": {
     "rows": 11,
     "cols": 8,
