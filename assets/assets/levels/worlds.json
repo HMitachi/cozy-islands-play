@@ -95,6 +95,7 @@
           0.493
         ]
       ],
+      "skin": "glass",
       "racer": {
         "startSpeed": 300,
         "speedUp": 5,
@@ -138,6 +139,7 @@
           0.386
         ]
       ],
+      "skin": "glass",
       "racer": {
         "startSpeed": 320,
         "speedUp": 6,
@@ -182,6 +184,7 @@
           0.71
         ]
       ],
+      "skin": "glass",
       "racer": {
         "startSpeed": 340,
         "speedUp": 6,
@@ -225,6 +228,7 @@
           0.615
         ]
       ],
+      "skin": "glass",
       "racer": {
         "startSpeed": 360,
         "speedUp": 7,

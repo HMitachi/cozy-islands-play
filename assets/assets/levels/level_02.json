@@ -49,5 +49,170 @@
   "scoring": {},
   "reward": {
     "coins": 50
+  },
+  "stages": {
+    "count": 10,
+    "coins_step": 10,
+    "at": {
+      "2": {
+        "grid": [
+          "A...",
+          ".BCB",
+          "....",
+          "A.C."
+        ],
+        "solution": [
+          "DDRDL",
+          "URRD",
+          "DRDL"
+        ]
+      },
+      "3": {
+        "note": "Bigger board: 5×5, 4 pairs",
+        "grid": [
+          "..B..",
+          ".D..B",
+          "D..C.",
+          "...A.",
+          "..AC."
+        ],
+        "solution": [
+          "LULDLDRR",
+          "DRURD",
+          "RDDL",
+          "ULDD"
+        ]
+      },
+      "4": {
+        "grid": [
+          ".A...",
+          "...C.",
+          "A.B.C",
+          "D.D..",
+          "..B.."
+        ],
+        "solution": [
+          "LDRDL",
+          "RDRDLL",
+          "LURRDD",
+          "DRUR"
+        ]
+      },
+      "5": {
+        "note": "6×6 board, 5 pairs",
+        "grid": [
+          "......",
+          "AB..E.",
+          "..A.C.",
+          ".D.E..",
+          ".B....",
+          "D...C."
+        ],
+        "solution": [
+          "URRDD",
+          "DLDDR",
+          "RDLDRDL",
+          "RDRDLLL",
+          "RULLDDD"
+        ]
+      },
+      "6": {
+        "grid": [
+          "......",
+          "C.A..A",
+          "......",
+          "C....D",
+          "BD.B..",
+          "...E.E"
+        ],
+        "solution": [
+          "URDRURD",
+          "DRRUR",
+          "URDDLD",
+          "ULDLULDLD",
+          "RURD"
+        ]
+      },
+      "7": {
+        "note": "Rocks block the way",
+        "grid": [
+          ".C...E.",
+          ".....#.",
+          "C.A..E.",
+          "...F..D",
+          ".#B..F.",
+          "...A.D.",
+          "....B.."
+        ],
+        "solution": [
+          "DLLDDDRURDRU",
+          "RRDD",
+          "LDRDL",
+          "DDDLU",
+          "RDDL",
+          "UULURRDDDRD"
+        ]
+      },
+      "8": {
+        "grid": [
+          "..F.D..",
+          "A....D.",
+          "...F.B.",
+          "..AC.#.",
+          "#.....B",
+          "....C.E",
+          "...E..."
+        ],
+        "solution": [
+          "URDRDLLDRDDLDRRURULU",
+          "RDD",
+          "RDRDL",
+          "RRDL",
+          "DLLL",
+          "RDRDL"
+        ]
+      },
+      "9": {
+        "note": "Bridges: two paths may cross, going straight over",
+        "grid": [
+          ".C....F",
+          ".#..G..",
+          ".CBE.E.",
+          "A..D+.F",
+          "..B.G..",
+          ".......",
+          "...AD.."
+        ],
+        "solution": [
+          "DDDRRR",
+          "DLDDRRUL",
+          "LDDR",
+          "RRDRDDLULD",
+          "ULURRRDD",
+          "DDD",
+          "DDD"
+        ]
+      },
+      "10": {
+        "grid": [
+          "...BF..",
+          "..C...F",
+          "D....E.",
+          ".B+..GE",
+          "..CG...",
+          "...A...",
+          "D#..A.."
+        ],
+        "solution": [
+          "LDRR",
+          "DDRDLLL",
+          "ULLDRDRDD",
+          "DDRDLD",
+          "RD",
+          "DRURD",
+          "DRDDLULUL"
+        ]
+      }
+    }
   }
 }
