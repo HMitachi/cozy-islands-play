@@ -1,9 +1,52 @@
 {
   "worlds": [
     {
+      "id": "outbreak",
+      "name": "Zombie Island",
+      "label": "Island 1 · Levels 1–3",
+      "levels": [
+        17,
+        18,
+        19
+      ],
+      "theme": "garden",
+      "mapBackground": "bg_outbreak_map",
+      "playBackground": "bg_outbreak_map",
+      "island": "island_outbreak",
+      "islandAspect": 1.828,
+      "stones": [
+        [
+          0.19,
+          0.7
+        ],
+        [
+          0.33,
+          0.826
+        ],
+        [
+          0.5,
+          0.757
+        ],
+        [
+          0.69,
+          0.826
+        ],
+        [
+          0.845,
+          0.7
+        ]
+      ],
+      "music": "outbreak",
+      "racer": {
+        "startSpeed": 380,
+        "speedUp": 7,
+        "maxSpeed": 1000
+      }
+    },
+    {
       "id": "garden",
       "name": "Cozy Garden Island",
-      "label": "Island 1 · Levels 1–5",
+      "label": "Island 2 · Levels 4–8",
       "levels": [
         1,
         2,
@@ -47,7 +90,7 @@
     {
       "id": "starlight",
       "name": "Starlight Planet",
-      "label": "Island 2 · Levels 6–9",
+      "label": "Island 3 · Levels 9–12",
       "levels": [
         6,
         7,
@@ -90,7 +133,7 @@
     {
       "id": "island3",
       "name": "Atlantic City",
-      "label": "Island 3 · Levels 10–14",
+      "label": "Island 4 · Levels 13–17",
       "levels": [
         11,
         12,
@@ -134,7 +177,7 @@
     {
       "id": "island4",
       "name": "Cloud Kingdom",
-      "label": "Island 4 · Levels 15–18",
+      "label": "Island 5 · Levels 18–21",
       "levels": [
         16,
         20,
@@ -172,49 +215,6 @@
         "startSpeed": 360,
         "speedUp": 7,
         "maxSpeed": 950
-      }
-    },
-    {
-      "id": "outbreak",
-      "name": "Outbreak City",
-      "label": "Island 5 · Levels 19–21",
-      "levels": [
-        17,
-        18,
-        19
-      ],
-      "theme": "garden",
-      "mapBackground": "bg_outbreak_map",
-      "playBackground": "bg_outbreak_map",
-      "island": "island_outbreak",
-      "islandAspect": 1.828,
-      "stones": [
-        [
-          0.19,
-          0.7
-        ],
-        [
-          0.33,
-          0.826
-        ],
-        [
-          0.5,
-          0.757
-        ],
-        [
-          0.69,
-          0.826
-        ],
-        [
-          0.845,
-          0.7
-        ]
-      ],
-      "music": "outbreak",
-      "racer": {
-        "startSpeed": 380,
-        "speedUp": 7,
-        "maxSpeed": 1000
       }
     }
   ]
