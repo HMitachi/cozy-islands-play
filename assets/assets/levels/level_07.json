@@ -3,7 +3,7 @@
   "world": "starlight",
   "mechanic": "catch",
   "title": "Catch the stars",
-  "instruction": "Stars add time, comets take it away. Catch 15 to win; last longer for more coins!",
+  "instruction": "Stars add time, comets take it away. Reach the goal before the clock runs out; last longer for more coins!",
   "icon": "startoken_cyan",
   "params": {
     "goal": 15,
@@ -12,6 +12,8 @@
     "timePerStar": 1,
     "timePerComet": 3,
     "speedUp": 0.015,
+    "fallSpeed": 1.0,
+    "cupScale": 1.0,
     "coinEvery": 5,
     "coinStart": 5,
     "coinStep": 5,
@@ -32,5 +34,78 @@
   "scoring": {},
   "reward": {
     "coins": 80
+  },
+  "stages": {
+    "count": 10,
+    "coins_step": 10,
+    "at": {
+      "2": {
+        "note": "Busier skies",
+        "goal": 19,
+        "spawnPerSecond": 1.75,
+        "fallSpeed": 1.05
+      },
+      "3": {
+        "goal": 21,
+        "spawnPerSecond": 1.9,
+        "fallSpeed": 1.1
+      },
+      "4": {
+        "note": "More comets",
+        "goal": 23,
+        "spawnPerSecond": 2.0,
+        "fallSpeed": 1.12,
+        "badChance": 0.25,
+        "badChanceMax": 0.58
+      },
+      "5": {
+        "note": "A smaller chalice",
+        "goal": 23,
+        "spawnPerSecond": 2.1,
+        "fallSpeed": 1.15,
+        "cupScale": 0.92
+      },
+      "6": {
+        "goal": 22,
+        "spawnPerSecond": 2.2,
+        "fallSpeed": 1.18,
+        "badChance": 0.27,
+        "badChanceMax": 0.6
+      },
+      "7": {
+        "note": "Smaller still, and it speeds up sooner",
+        "goal": 21,
+        "spawnPerSecond": 2.3,
+        "fallSpeed": 1.2,
+        "badChance": 0.28,
+        "cupScale": 0.86,
+        "speedUp": 0.017
+      },
+      "8": {
+        "goal": 21,
+        "spawnPerSecond": 2.4,
+        "fallSpeed": 1.22,
+        "badChance": 0.29,
+        "badChanceMax": 0.62
+      },
+      "9": {
+        "note": "The narrowest chalice",
+        "goal": 20,
+        "spawnPerSecond": 2.5,
+        "fallSpeed": 1.25,
+        "badChance": 0.3,
+        "cupScale": 0.8,
+        "speedUp": 0.018
+      },
+      "10": {
+        "note": "A meteor shower",
+        "goal": 19,
+        "spawnPerSecond": 2.6,
+        "fallSpeed": 1.28,
+        "badChance": 0.31,
+        "badChanceMax": 0.64,
+        "speedUp": 0.02
+      }
+    }
   }
 }
