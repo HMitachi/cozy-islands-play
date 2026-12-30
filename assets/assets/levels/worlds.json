@@ -193,12 +193,11 @@
     {
       "id": "island4",
       "name": "Cloud Kingdom",
-      "label": "Island 5 · Levels 16–19",
+      "label": "Island 5 · Levels 16–18",
       "levels": [
         16,
         20,
-        21,
-        22
+        21
       ],
       "theme": "garden",
       "mapBackground": "bg_cloud_map",
