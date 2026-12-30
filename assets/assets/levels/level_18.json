@@ -54,7 +54,7 @@
     },
     "zombieSpeed": 0.6,
     "zombieHunt": 0.45,
-    "walkSpeed": 1.0,
+    "walkSpeed": 1,
     "hold": 0,
     "exitGuards": 4,
     "exitSupplies": 3
