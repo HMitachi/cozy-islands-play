@@ -3,7 +3,7 @@
   "world": "island3",
   "mechanic": "spot",
   "title": "Spot the difference",
-  "instruction": "The bottom picture has 5 differences. Tap them!",
+  "instruction": "The bottom picture is different in a few places. Tap them!",
   "icon": "flower_pink",
   "params": {
     "picture": "bg_garden_play",
@@ -85,5 +85,1183 @@
   "scoring": {},
   "reward": {
     "coins": 70
+  },
+  "stages": {
+    "count": 10,
+    "coins_step": 10,
+    "at": {
+      "2": {
+        "note": "A new picture",
+        "picture": "bg_garden_play",
+        "cropX": 0,
+        "cropY": -0.6,
+        "decor": [
+          {
+            "item": "lantern_blue",
+            "x": 0.29,
+            "y": 0.502,
+            "size": 0.09
+          },
+          {
+            "item": "odd_cherries",
+            "x": 0.227,
+            "y": 0.796,
+            "size": 0.09
+          },
+          {
+            "item": "odd_dragonfly",
+            "x": 0.525,
+            "y": 0.806,
+            "size": 0.09
+          },
+          {
+            "item": "odd_ladybug",
+            "x": 0.698,
+            "y": 0.138,
+            "size": 0.09
+          },
+          {
+            "item": "odd_apple",
+            "x": 0.742,
+            "y": 0.44,
+            "size": 0.09
+          },
+          {
+            "item": "odd_duck",
+            "x": 0.83,
+            "y": 0.589,
+            "size": 0.09
+          },
+          {
+            "item": "odd_duck",
+            "x": 0.847,
+            "y": 0.184,
+            "size": 0.09
+          }
+        ],
+        "differences": [
+          {
+            "kind": "add",
+            "item": "odd_dragonfly",
+            "x": 0.835,
+            "y": 0.362,
+            "size": 0.1
+          },
+          {
+            "kind": "swap",
+            "item": "odd_bee",
+            "x": 0.906,
+            "y": 0.824,
+            "size": 0.1,
+            "item2": "icon_sunflower_pot"
+          },
+          {
+            "kind": "add",
+            "item": "flower_purple",
+            "x": 0.083,
+            "y": 0.742,
+            "size": 0.1
+          },
+          {
+            "kind": "grow",
+            "item": "icon_sunflower_pot",
+            "x": 0.692,
+            "y": 0.836,
+            "size": 0.1
+          },
+          {
+            "kind": "missing",
+            "item": "odd_duck",
+            "x": 0.446,
+            "y": 0.13,
+            "size": 0.1
+          }
+        ]
+      },
+      "3": {
+        "note": "6 differences",
+        "picture": "bg_sea_play",
+        "cropX": 0,
+        "cropY": 0.6,
+        "decor": [
+          {
+            "item": "lantern_blue",
+            "x": 0.489,
+            "y": 0.542,
+            "size": 0.09
+          },
+          {
+            "item": "gem_green",
+            "x": 0.319,
+            "y": 0.424,
+            "size": 0.09
+          },
+          {
+            "item": "odd_octopus",
+            "x": 0.112,
+            "y": 0.716,
+            "size": 0.09
+          },
+          {
+            "item": "icon_coin",
+            "x": 0.253,
+            "y": 0.26,
+            "size": 0.09
+          },
+          {
+            "item": "odd_octopus",
+            "x": 0.209,
+            "y": 0.768,
+            "size": 0.09
+          },
+          {
+            "item": "icon_coin",
+            "x": 0.775,
+            "y": 0.246,
+            "size": 0.09
+          },
+          {
+            "item": "odd_crab",
+            "x": 0.371,
+            "y": 0.193,
+            "size": 0.09
+          },
+          {
+            "item": "lantern_green",
+            "x": 0.197,
+            "y": 0.392,
+            "size": 0.09
+          }
+        ],
+        "differences": [
+          {
+            "kind": "grow",
+            "item": "icon_coin",
+            "x": 0.903,
+            "y": 0.481,
+            "size": 0.1
+          },
+          {
+            "kind": "add",
+            "item": "gem_green",
+            "x": 0.675,
+            "y": 0.351,
+            "size": 0.1
+          },
+          {
+            "kind": "swap",
+            "item": "odd_fish",
+            "x": 0.807,
+            "y": 0.844,
+            "size": 0.1,
+            "item2": "money_diamond"
+          },
+          {
+            "kind": "missing",
+            "item": "money_diamond",
+            "x": 0.518,
+            "y": 0.75,
+            "size": 0.1
+          },
+          {
+            "kind": "missing",
+            "item": "lantern_blue",
+            "x": 0.23,
+            "y": 0.578,
+            "size": 0.1
+          },
+          {
+            "kind": "add",
+            "item": "lantern_green",
+            "x": 0.485,
+            "y": 0.18,
+            "size": 0.1
+          }
+        ]
+      },
+      "4": {
+        "picture": "bg_starlight_play",
+        "cropX": 0,
+        "cropY": 0.0,
+        "decor": [
+          {
+            "item": "gem_red",
+            "x": 0.884,
+            "y": 0.229,
+            "size": 0.085
+          },
+          {
+            "item": "gem_green",
+            "x": 0.652,
+            "y": 0.575,
+            "size": 0.085
+          },
+          {
+            "item": "gem_green",
+            "x": 0.468,
+            "y": 0.797,
+            "size": 0.085
+          },
+          {
+            "item": "lantern_gold",
+            "x": 0.578,
+            "y": 0.847,
+            "size": 0.085
+          },
+          {
+            "item": "startoken_violet",
+            "x": 0.285,
+            "y": 0.658,
+            "size": 0.085
+          },
+          {
+            "item": "gem_green",
+            "x": 0.245,
+            "y": 0.127,
+            "size": 0.085
+          },
+          {
+            "item": "startoken_gold",
+            "x": 0.277,
+            "y": 0.513,
+            "size": 0.085
+          },
+          {
+            "item": "lantern_gold",
+            "x": 0.53,
+            "y": 0.676,
+            "size": 0.085
+          },
+          {
+            "item": "gem_blue",
+            "x": 0.739,
+            "y": 0.51,
+            "size": 0.085
+          }
+        ],
+        "differences": [
+          {
+            "kind": "swap",
+            "item": "gem_gold",
+            "x": 0.689,
+            "y": 0.715,
+            "size": 0.095,
+            "item2": "gem_red"
+          },
+          {
+            "kind": "add",
+            "item": "gem_red",
+            "x": 0.362,
+            "y": 0.279,
+            "size": 0.095
+          },
+          {
+            "kind": "grow",
+            "item": "startoken_violet",
+            "x": 0.123,
+            "y": 0.865,
+            "size": 0.095
+          },
+          {
+            "kind": "add",
+            "item": "startoken_pink",
+            "x": 0.169,
+            "y": 0.42,
+            "size": 0.095
+          },
+          {
+            "kind": "missing",
+            "item": "startoken_pink",
+            "x": 0.733,
+            "y": 0.168,
+            "size": 0.095
+          },
+          {
+            "kind": "missing",
+            "item": "gem_green",
+            "x": 0.562,
+            "y": 0.43,
+            "size": 0.095
+          }
+        ]
+      },
+      "5": {
+        "note": "Some things are flipped",
+        "picture": "bg_cloud_play",
+        "cropX": 0,
+        "cropY": 0.5,
+        "decor": [
+          {
+            "item": "odd_butterfly",
+            "x": 0.51,
+            "y": 0.685,
+            "size": 0.085
+          },
+          {
+            "item": "odd_robin",
+            "x": 0.692,
+            "y": 0.57,
+            "size": 0.085
+          },
+          {
+            "item": "odd_robin",
+            "x": 0.442,
+            "y": 0.496,
+            "size": 0.085
+          },
+          {
+            "item": "odd_parrot",
+            "x": 0.66,
+            "y": 0.436,
+            "size": 0.085
+          },
+          {
+            "item": "odd_goat",
+            "x": 0.264,
+            "y": 0.575,
+            "size": 0.085
+          },
+          {
+            "item": "money_pouch",
+            "x": 0.724,
+            "y": 0.232,
+            "size": 0.085
+          },
+          {
+            "item": "odd_sheep",
+            "x": 0.646,
+            "y": 0.862,
+            "size": 0.085
+          },
+          {
+            "item": "money_coins",
+            "x": 0.613,
+            "y": 0.298,
+            "size": 0.085
+          },
+          {
+            "item": "lantern_blue",
+            "x": 0.807,
+            "y": 0.668,
+            "size": 0.085
+          },
+          {
+            "item": "startoken_gold",
+            "x": 0.874,
+            "y": 0.496,
+            "size": 0.085
+          }
+        ],
+        "differences": [
+          {
+            "kind": "swap",
+            "item": "startoken_gold",
+            "x": 0.096,
+            "y": 0.505,
+            "size": 0.09,
+            "item2": "startoken_pink"
+          },
+          {
+            "kind": "missing",
+            "item": "odd_dragonfly",
+            "x": 0.531,
+            "y": 0.193,
+            "size": 0.09
+          },
+          {
+            "kind": "grow",
+            "item": "odd_butterfly",
+            "x": 0.315,
+            "y": 0.322,
+            "size": 0.09
+          },
+          {
+            "kind": "flip",
+            "item": "odd_parrot",
+            "x": 0.873,
+            "y": 0.249,
+            "size": 0.09
+          },
+          {
+            "kind": "add",
+            "item": "money_coins",
+            "x": 0.165,
+            "y": 0.765,
+            "size": 0.09
+          },
+          {
+            "kind": "swap",
+            "item": "odd_butterfly",
+            "x": 0.582,
+            "y": 0.545,
+            "size": 0.09,
+            "item2": "startoken_gold"
+          },
+          {
+            "kind": "add",
+            "item": "lantern_blue",
+            "x": 0.393,
+            "y": 0.831,
+            "size": 0.09
+          }
+        ]
+      },
+      "6": {
+        "picture": "bg_garden_map",
+        "cropX": 0,
+        "cropY": -0.2,
+        "decor": [
+          {
+            "item": "odd_fox",
+            "x": 0.853,
+            "y": 0.147,
+            "size": 0.08
+          },
+          {
+            "item": "odd_apple",
+            "x": 0.544,
+            "y": 0.171,
+            "size": 0.08
+          },
+          {
+            "item": "lantern_green",
+            "x": 0.404,
+            "y": 0.412,
+            "size": 0.08
+          },
+          {
+            "item": "odd_bee",
+            "x": 0.168,
+            "y": 0.236,
+            "size": 0.08
+          },
+          {
+            "item": "odd_strawberry",
+            "x": 0.847,
+            "y": 0.544,
+            "size": 0.08
+          },
+          {
+            "item": "odd_bee",
+            "x": 0.658,
+            "y": 0.815,
+            "size": 0.08
+          },
+          {
+            "item": "flower_purple",
+            "x": 0.871,
+            "y": 0.698,
+            "size": 0.08
+          },
+          {
+            "item": "flower_purple",
+            "x": 0.55,
+            "y": 0.642,
+            "size": 0.08
+          },
+          {
+            "item": "odd_dragonfly",
+            "x": 0.691,
+            "y": 0.616,
+            "size": 0.08
+          },
+          {
+            "item": "odd_dragonfly",
+            "x": 0.649,
+            "y": 0.395,
+            "size": 0.08
+          },
+          {
+            "item": "odd_pear",
+            "x": 0.272,
+            "y": 0.227,
+            "size": 0.08
+          }
+        ],
+        "differences": [
+          {
+            "kind": "missing",
+            "item": "odd_pear",
+            "x": 0.849,
+            "y": 0.408,
+            "size": 0.09
+          },
+          {
+            "kind": "swap",
+            "item": "odd_apple",
+            "x": 0.195,
+            "y": 0.832,
+            "size": 0.09,
+            "item2": "odd_robin"
+          },
+          {
+            "kind": "add",
+            "item": "flower_yellow",
+            "x": 0.556,
+            "y": 0.456,
+            "size": 0.09
+          },
+          {
+            "kind": "grow",
+            "item": "flower_purple",
+            "x": 0.379,
+            "y": 0.614,
+            "size": 0.09
+          },
+          {
+            "kind": "flip",
+            "item": "odd_bee",
+            "x": 0.368,
+            "y": 0.171,
+            "size": 0.09
+          },
+          {
+            "kind": "swap",
+            "item": "odd_dragonfly",
+            "x": 0.128,
+            "y": 0.575,
+            "size": 0.09,
+            "item2": "odd_pear"
+          },
+          {
+            "kind": "add",
+            "item": "odd_strawberry",
+            "x": 0.694,
+            "y": 0.179,
+            "size": 0.09
+          }
+        ]
+      },
+      "7": {
+        "note": "Some things change colour",
+        "picture": "bg_sea_map",
+        "cropX": 0,
+        "cropY": 0.3,
+        "decor": [
+          {
+            "item": "lantern_green",
+            "x": 0.706,
+            "y": 0.34,
+            "size": 0.08
+          },
+          {
+            "item": "money_diamond",
+            "x": 0.298,
+            "y": 0.633,
+            "size": 0.08
+          },
+          {
+            "item": "gem_red",
+            "x": 0.261,
+            "y": 0.467,
+            "size": 0.08
+          },
+          {
+            "item": "odd_octopus",
+            "x": 0.764,
+            "y": 0.452,
+            "size": 0.08
+          },
+          {
+            "item": "odd_crab",
+            "x": 0.15,
+            "y": 0.832,
+            "size": 0.08
+          },
+          {
+            "item": "gem_green",
+            "x": 0.384,
+            "y": 0.268,
+            "size": 0.08
+          },
+          {
+            "item": "gem_green",
+            "x": 0.826,
+            "y": 0.137,
+            "size": 0.08
+          },
+          {
+            "item": "lantern_blue",
+            "x": 0.487,
+            "y": 0.236,
+            "size": 0.08
+          },
+          {
+            "item": "lantern_blue",
+            "x": 0.375,
+            "y": 0.77,
+            "size": 0.08
+          },
+          {
+            "item": "lantern_green",
+            "x": 0.206,
+            "y": 0.262,
+            "size": 0.08
+          },
+          {
+            "item": "gem_gold",
+            "x": 0.652,
+            "y": 0.447,
+            "size": 0.08
+          },
+          {
+            "item": "money_diamond",
+            "x": 0.526,
+            "y": 0.434,
+            "size": 0.08
+          }
+        ],
+        "differences": [
+          {
+            "kind": "flip",
+            "item": "odd_dolphin",
+            "x": 0.384,
+            "y": 0.121,
+            "size": 0.085
+          },
+          {
+            "kind": "swap",
+            "item": "icon_coin",
+            "x": 0.431,
+            "y": 0.43,
+            "size": 0.085,
+            "item2": "odd_crab"
+          },
+          {
+            "kind": "grow",
+            "item": "odd_crab",
+            "x": 0.675,
+            "y": 0.708,
+            "size": 0.085
+          },
+          {
+            "kind": "tint",
+            "item": "money_coins",
+            "x": 0.15,
+            "y": 0.564,
+            "size": 0.085,
+            "tint": "#3A7BFF"
+          },
+          {
+            "kind": "add",
+            "item": "lantern_green",
+            "x": 0.09,
+            "y": 0.278,
+            "size": 0.085
+          },
+          {
+            "kind": "tint",
+            "item": "money_coins",
+            "x": 0.515,
+            "y": 0.875,
+            "size": 0.085,
+            "tint": "#FF4FA0"
+          },
+          {
+            "kind": "swap",
+            "item": "gem_green",
+            "x": 0.278,
+            "y": 0.853,
+            "size": 0.085,
+            "item2": "gem_blue"
+          },
+          {
+            "kind": "missing",
+            "item": "gem_blue",
+            "x": 0.888,
+            "y": 0.639,
+            "size": 0.085
+          }
+        ]
+      },
+      "8": {
+        "picture": "bg_starlight_map",
+        "cropX": 0,
+        "cropY": -0.5,
+        "decor": [
+          {
+            "item": "startoken_orange",
+            "x": 0.189,
+            "y": 0.571,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_violet",
+            "x": 0.273,
+            "y": 0.747,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_pink",
+            "x": 0.767,
+            "y": 0.408,
+            "size": 0.075
+          },
+          {
+            "item": "odd_owl",
+            "x": 0.653,
+            "y": 0.801,
+            "size": 0.075
+          },
+          {
+            "item": "gem_green",
+            "x": 0.453,
+            "y": 0.827,
+            "size": 0.075
+          },
+          {
+            "item": "lantern_pink",
+            "x": 0.91,
+            "y": 0.465,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_gold",
+            "x": 0.858,
+            "y": 0.128,
+            "size": 0.075
+          },
+          {
+            "item": "gem_green",
+            "x": 0.454,
+            "y": 0.137,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_gold",
+            "x": 0.294,
+            "y": 0.86,
+            "size": 0.075
+          },
+          {
+            "item": "lantern_gold",
+            "x": 0.567,
+            "y": 0.441,
+            "size": 0.075
+          },
+          {
+            "item": "gem_green",
+            "x": 0.778,
+            "y": 0.815,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_violet",
+            "x": 0.351,
+            "y": 0.14,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_cyan",
+            "x": 0.75,
+            "y": 0.699,
+            "size": 0.075
+          }
+        ],
+        "differences": [
+          {
+            "kind": "swap",
+            "item": "startoken_orange",
+            "x": 0.367,
+            "y": 0.764,
+            "size": 0.08,
+            "item2": "startoken_gold"
+          },
+          {
+            "kind": "tint",
+            "item": "gem_green",
+            "x": 0.892,
+            "y": 0.634,
+            "size": 0.08,
+            "tint": "#FFB000"
+          },
+          {
+            "kind": "swap",
+            "item": "lantern_pink",
+            "x": 0.625,
+            "y": 0.266,
+            "size": 0.08,
+            "item2": "lantern_gold"
+          },
+          {
+            "kind": "tint",
+            "item": "icon_star_gold",
+            "x": 0.323,
+            "y": 0.292,
+            "size": 0.08,
+            "tint": "#B04FFF"
+          },
+          {
+            "kind": "grow",
+            "item": "gem_green",
+            "x": 0.643,
+            "y": 0.622,
+            "size": 0.08
+          },
+          {
+            "kind": "add",
+            "item": "startoken_gold",
+            "x": 0.864,
+            "y": 0.262,
+            "size": 0.08
+          },
+          {
+            "kind": "flip",
+            "item": "odd_owl",
+            "x": 0.083,
+            "y": 0.669,
+            "size": 0.08
+          },
+          {
+            "kind": "missing",
+            "item": "gem_red",
+            "x": 0.164,
+            "y": 0.126,
+            "size": 0.08
+          }
+        ]
+      },
+      "9": {
+        "note": "9 differences",
+        "picture": "bg_cloud_map",
+        "cropX": 0,
+        "cropY": 0.2,
+        "decor": [
+          {
+            "item": "lantern_gold",
+            "x": 0.919,
+            "y": 0.31,
+            "size": 0.075
+          },
+          {
+            "item": "money_pouch",
+            "x": 0.15,
+            "y": 0.366,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_cyan",
+            "x": 0.087,
+            "y": 0.706,
+            "size": 0.075
+          },
+          {
+            "item": "odd_goat",
+            "x": 0.756,
+            "y": 0.181,
+            "size": 0.075
+          },
+          {
+            "item": "money_coins",
+            "x": 0.304,
+            "y": 0.271,
+            "size": 0.075
+          },
+          {
+            "item": "odd_goat",
+            "x": 0.457,
+            "y": 0.815,
+            "size": 0.075
+          },
+          {
+            "item": "lantern_blue",
+            "x": 0.48,
+            "y": 0.601,
+            "size": 0.075
+          },
+          {
+            "item": "odd_goat",
+            "x": 0.897,
+            "y": 0.869,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_cyan",
+            "x": 0.543,
+            "y": 0.47,
+            "size": 0.075
+          },
+          {
+            "item": "startoken_pink",
+            "x": 0.274,
+            "y": 0.808,
+            "size": 0.075
+          },
+          {
+            "item": "lantern_gold",
+            "x": 0.447,
+            "y": 0.391,
+            "size": 0.075
+          },
+          {
+            "item": "odd_owl",
+            "x": 0.725,
+            "y": 0.486,
+            "size": 0.075
+          },
+          {
+            "item": "money_coins",
+            "x": 0.477,
+            "y": 0.276,
+            "size": 0.075
+          },
+          {
+            "item": "lantern_gold",
+            "x": 0.58,
+            "y": 0.761,
+            "size": 0.075
+          }
+        ],
+        "differences": [
+          {
+            "kind": "add",
+            "item": "startoken_gold",
+            "x": 0.571,
+            "y": 0.186,
+            "size": 0.08
+          },
+          {
+            "kind": "flip",
+            "item": "odd_parrot",
+            "x": 0.325,
+            "y": 0.696,
+            "size": 0.08
+          },
+          {
+            "kind": "swap",
+            "item": "odd_sheep",
+            "x": 0.864,
+            "y": 0.466,
+            "size": 0.08,
+            "item2": "odd_goat"
+          },
+          {
+            "kind": "missing",
+            "item": "odd_dragonfly",
+            "x": 0.79,
+            "y": 0.734,
+            "size": 0.08
+          },
+          {
+            "kind": "swap",
+            "item": "odd_robin",
+            "x": 0.608,
+            "y": 0.609,
+            "size": 0.08,
+            "item2": "odd_sheep"
+          },
+          {
+            "kind": "tint",
+            "item": "startoken_pink",
+            "x": 0.356,
+            "y": 0.122,
+            "size": 0.08,
+            "tint": "#FF4FA0"
+          },
+          {
+            "kind": "add",
+            "item": "odd_butterfly",
+            "x": 0.156,
+            "y": 0.537,
+            "size": 0.08
+          },
+          {
+            "kind": "tint",
+            "item": "lantern_gold",
+            "x": 0.086,
+            "y": 0.874,
+            "size": 0.08,
+            "tint": "#B04FFF"
+          },
+          {
+            "kind": "grow",
+            "item": "odd_goat",
+            "x": 0.129,
+            "y": 0.143,
+            "size": 0.08
+          }
+        ]
+      },
+      "10": {
+        "note": "10 differences",
+        "picture": "bg_garden_play",
+        "cropX": 0,
+        "cropY": 0.1,
+        "decor": [
+          {
+            "item": "odd_pear",
+            "x": 0.725,
+            "y": 0.662,
+            "size": 0.07
+          },
+          {
+            "item": "lantern_pink",
+            "x": 0.783,
+            "y": 0.435,
+            "size": 0.07
+          },
+          {
+            "item": "flower_yellow",
+            "x": 0.507,
+            "y": 0.851,
+            "size": 0.07
+          },
+          {
+            "item": "flower_purple",
+            "x": 0.897,
+            "y": 0.396,
+            "size": 0.07
+          },
+          {
+            "item": "odd_pear",
+            "x": 0.819,
+            "y": 0.858,
+            "size": 0.07
+          },
+          {
+            "item": "odd_dragonfly",
+            "x": 0.528,
+            "y": 0.258,
+            "size": 0.07
+          },
+          {
+            "item": "icon_sunflower_pot",
+            "x": 0.284,
+            "y": 0.621,
+            "size": 0.07
+          },
+          {
+            "item": "odd_apple",
+            "x": 0.139,
+            "y": 0.875,
+            "size": 0.07
+          },
+          {
+            "item": "odd_dragonfly",
+            "x": 0.272,
+            "y": 0.242,
+            "size": 0.07
+          },
+          {
+            "item": "odd_fox",
+            "x": 0.646,
+            "y": 0.401,
+            "size": 0.07
+          },
+          {
+            "item": "odd_butterfly",
+            "x": 0.542,
+            "y": 0.125,
+            "size": 0.07
+          },
+          {
+            "item": "odd_butterfly",
+            "x": 0.522,
+            "y": 0.45,
+            "size": 0.07
+          },
+          {
+            "item": "flower_yellow",
+            "x": 0.502,
+            "y": 0.582,
+            "size": 0.07
+          },
+          {
+            "item": "odd_ladybug",
+            "x": 0.086,
+            "y": 0.506,
+            "size": 0.07
+          },
+          {
+            "item": "flower_purple",
+            "x": 0.383,
+            "y": 0.346,
+            "size": 0.07
+          },
+          {
+            "item": "odd_duck",
+            "x": 0.854,
+            "y": 0.497,
+            "size": 0.07
+          }
+        ],
+        "differences": [
+          {
+            "kind": "add",
+            "item": "odd_ladybug",
+            "x": 0.775,
+            "y": 0.559,
+            "size": 0.075
+          },
+          {
+            "kind": "swap",
+            "item": "odd_cherries",
+            "x": 0.648,
+            "y": 0.816,
+            "size": 0.075,
+            "item2": "odd_fox"
+          },
+          {
+            "kind": "missing",
+            "item": "odd_dragonfly",
+            "x": 0.341,
+            "y": 0.87,
+            "size": 0.075
+          },
+          {
+            "kind": "tint",
+            "item": "odd_apple",
+            "x": 0.41,
+            "y": 0.149,
+            "size": 0.075,
+            "tint": "#B04FFF"
+          },
+          {
+            "kind": "grow",
+            "item": "lantern_blue",
+            "x": 0.704,
+            "y": 0.273,
+            "size": 0.075
+          },
+          {
+            "kind": "swap",
+            "item": "flower_purple",
+            "x": 0.153,
+            "y": 0.69,
+            "size": 0.075,
+            "item2": "flower_yellow"
+          },
+          {
+            "kind": "tint",
+            "item": "lantern_gold",
+            "x": 0.134,
+            "y": 0.256,
+            "size": 0.075,
+            "tint": "#FFB000"
+          },
+          {
+            "kind": "missing",
+            "item": "odd_butterfly",
+            "x": 0.419,
+            "y": 0.487,
+            "size": 0.075
+          },
+          {
+            "kind": "add",
+            "item": "odd_robin",
+            "x": 0.912,
+            "y": 0.215,
+            "size": 0.075
+          },
+          {
+            "kind": "flip",
+            "item": "odd_fox",
+            "x": 0.918,
+            "y": 0.804,
+            "size": 0.075
+          }
+        ]
+      }
+    }
   }
 }
