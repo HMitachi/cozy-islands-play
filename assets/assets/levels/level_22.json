@@ -14,12 +14,14 @@
     ],
     "target": 15,
     "lives": 3,
-    "startSpeed": 75,
-    "maxSpeed": 230,
-    "speedUp": 1.0,
-    "startGap": 3.6,
-    "minGap": 1.4,
-    "gapDown": 0.025
+    "startSpeed": 50,
+    "maxSpeed": 200,
+    "speedUp": 0.5,
+    "startGap": 9,
+    "minGap": 2.5,
+    "gapDown": 0.03,
+    "startKinds": 2,
+    "newKindEvery": 3
   },
   "scoring": {},
   "reward": {
