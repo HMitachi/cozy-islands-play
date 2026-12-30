@@ -1,8 +1,6 @@
 {
   "game": {
     "askRating": false,
-    "bonusRace": true,
-    "bonusCoalDrop": true,
     "blocks": {
       "startSpeed": 1.2,
       "speedUp": 0.015,

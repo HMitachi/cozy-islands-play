@@ -1,0 +1,15 @@
+{
+  "id": 20,
+  "world": "island4",
+  "mechanic": "racer",
+  "title": "Cloud kart race",
+  "instruction": "Tap left or right to switch lanes. Dodge rocks, logs and slower karts, grab coins and beat the target score!",
+  "icon": "racer_kart",
+  "params": {
+    "target": 1500
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 60
+  }
+}

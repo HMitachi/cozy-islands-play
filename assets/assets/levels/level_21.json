@@ -1,0 +1,15 @@
+{
+  "id": 21,
+  "world": "island4",
+  "mechanic": "coaldrop",
+  "title": "Coal drop",
+  "instruction": "Slide the falling coal left or right and flick down to drop it. Fill whole rows to burn them away and beat the target score!",
+  "icon": "icon_coin",
+  "params": {
+    "target": 1000
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 60
+  }
+}
