@@ -1,0 +1,28 @@
+{
+  "id": 22,
+  "world": "island4",
+  "mechanic": "animals",
+  "title": "Animal Homes",
+  "instruction": "Tap a crossing to swing its bridge and send every animal to the cave with its picture!",
+  "icon": "icon_star_gold",
+  "params": {
+    "animals": [
+      "elephant",
+      "lion",
+      "tiger",
+      "horse"
+    ],
+    "target": 15,
+    "lives": 3,
+    "startSpeed": 110,
+    "maxSpeed": 260,
+    "speedUp": 1.2,
+    "startGap": 3.4,
+    "minGap": 1.3,
+    "gapDown": 0.025
+  },
+  "scoring": {},
+  "reward": {
+    "coins": 60
+  }
+}

@@ -134,11 +134,12 @@
     {
       "id": "island4",
       "name": "Cloud Kingdom",
-      "label": "Island 4 · Levels 15–17",
+      "label": "Island 4 · Levels 15–18",
       "levels": [
         16,
         20,
-        21
+        21,
+        22
       ],
       "theme": "garden",
       "mapBackground": "bg_cloud_map",
@@ -176,7 +177,7 @@
     {
       "id": "outbreak",
       "name": "Outbreak City",
-      "label": "Island 5 · Levels 18–20",
+      "label": "Island 5 · Levels 19–21",
       "levels": [
         17,
         18,
