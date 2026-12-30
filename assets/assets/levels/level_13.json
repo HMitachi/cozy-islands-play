@@ -15,5 +15,18 @@
   "scoring": {},
   "reward": {
     "coins": 60
+  },
+  "stages": {
+    "count": 5,
+    "coins_step": 10,
+    "at": {
+      "2": {
+        "note": "the pieces are scattered differently"
+      },
+      "3": {
+        "size": 4,
+        "note": "smaller pieces: 4 × 4"
+      }
+    }
   }
 }

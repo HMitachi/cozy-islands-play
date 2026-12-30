@@ -38,5 +38,31 @@
   "scoring": {},
   "reward": {
     "coins": 50
+  },
+  "stages": {
+    "count": 6,
+    "coins_step": 10,
+    "grow": {
+      "goal": [
+        25,
+        300
+      ],
+      "badChance": [
+        0.03,
+        0.4
+      ],
+      "spawnPerSecond": [
+        0.1,
+        2.2
+      ]
+    },
+    "at": {
+      "3": {
+        "note": "more grumpy clouds"
+      },
+      "5": {
+        "note": "a bigger goal and busier skies"
+      }
+    }
   }
 }

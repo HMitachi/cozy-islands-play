@@ -85,5 +85,73 @@
   "scoring": {},
   "reward": {
     "coins": 160
+  },
+  "card": "zombie_prisoner_1",
+  "cardBack": "wall_prison_door",
+  "stages": {
+    "count": 10,
+    "coins_step": 20,
+    "grow": {
+      "spawnEvery": [
+        -0.3,
+        3.2
+      ],
+      "maxZombies": [
+        1,
+        18
+      ],
+      "startZombies": [
+        0.6,
+        11
+      ],
+      "zombieSpeed": [
+        0.025,
+        0.85
+      ],
+      "zombieHunt": [
+        0.04,
+        0.8
+      ],
+      "exitGuards": [
+        0.5,
+        10
+      ],
+      "hold": [
+        3,
+        70
+      ]
+    },
+    "at": {
+      "2": {
+        "note": "more zombies, and the engine takes longer to start"
+      },
+      "4": {
+        "mix": {
+          "walker": 0.48,
+          "runner": 0.34,
+          "brute": 0.18
+        },
+        "note": "more runners on the cell blocks"
+      },
+      "6": {
+        "mix": {
+          "walker": 0.42,
+          "runner": 0.34,
+          "brute": 0.24
+        },
+        "note": "brutes appear more often (3 head shots each)"
+      },
+      "8": {
+        "note": "a bigger horde in the garage"
+      },
+      "10": {
+        "mix": {
+          "walker": 0.36,
+          "runner": 0.36,
+          "brute": 0.28
+        },
+        "note": "the last stand: hold the line for over a minute"
+      }
+    }
   }
 }

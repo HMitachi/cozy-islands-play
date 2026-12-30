@@ -22,5 +22,23 @@
   },
   "reward": {
     "coins": 80
+  },
+  "stages": {
+    "count": 6,
+    "coins_step": 10,
+    "grow": {
+      "scrambleMoves": [
+        2,
+        38
+      ]
+    },
+    "at": {
+      "2": {
+        "note": "a new mix of the picture"
+      },
+      "4": {
+        "note": "more scrambled"
+      }
+    }
   }
 }

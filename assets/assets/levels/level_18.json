@@ -62,5 +62,69 @@
   "scoring": {},
   "reward": {
     "coins": 140
+  },
+  "card": "zombie_office_woman_1",
+  "cardBack": "wall_office_door",
+  "stages": {
+    "count": 10,
+    "coins_step": 15,
+    "grow": {
+      "spawnEvery": [
+        -0.3,
+        3.5
+      ],
+      "maxZombies": [
+        1,
+        17
+      ],
+      "startZombies": [
+        0.6,
+        10
+      ],
+      "zombieSpeed": [
+        0.025,
+        0.85
+      ],
+      "zombieHunt": [
+        0.04,
+        0.8
+      ],
+      "exitGuards": [
+        0.5,
+        9
+      ]
+    },
+    "at": {
+      "2": {
+        "note": "more zombies, and a little faster"
+      },
+      "4": {
+        "mix": {
+          "walker": 0.52,
+          "runner": 0.32,
+          "brute": 0.16
+        },
+        "note": "more runners in the corridors"
+      },
+      "6": {
+        "mix": {
+          "walker": 0.45,
+          "runner": 0.33,
+          "brute": 0.22
+        },
+        "note": "brutes appear more often (3 head shots each)"
+      },
+      "8": {
+        "note": "a bigger horde guards the exit"
+      },
+      "10": {
+        "mix": {
+          "walker": 0.38,
+          "runner": 0.36,
+          "brute": 0.26
+        },
+        "note": "the last stand: the fastest, hungriest zombies yet"
+      }
+    }
   }
 }

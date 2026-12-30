@@ -16,5 +16,25 @@
   "scoring": {},
   "reward": {
     "coins": 60
+  },
+  "stages": {
+    "count": 8,
+    "coins_step": 10,
+    "grow": {
+      "branchiness": [
+        0.04,
+        0.85
+      ]
+    },
+    "at": {
+      "2": {
+        "note": "a new maze"
+      },
+      "5": {
+        "rows": 13,
+        "cols": 9,
+        "note": "a bigger maze with more dead ends"
+      }
+    }
   }
 }

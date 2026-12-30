@@ -60,5 +60,69 @@
   "scoring": {},
   "reward": {
     "coins": 120
+  },
+  "card": "zombie_doctor_1",
+  "cardBack": "wall_hosp_door",
+  "stages": {
+    "count": 10,
+    "coins_step": 15,
+    "grow": {
+      "spawnEvery": [
+        -0.35,
+        3.5
+      ],
+      "maxZombies": [
+        1,
+        16
+      ],
+      "startZombies": [
+        0.6,
+        9
+      ],
+      "zombieSpeed": [
+        0.025,
+        0.85
+      ],
+      "zombieHunt": [
+        0.04,
+        0.8
+      ],
+      "exitGuards": [
+        0.5,
+        9
+      ]
+    },
+    "at": {
+      "2": {
+        "note": "more zombies, and a little faster"
+      },
+      "4": {
+        "mix": {
+          "walker": 0.6,
+          "runner": 0.28,
+          "brute": 0.12
+        },
+        "note": "more runners join the walkers"
+      },
+      "6": {
+        "mix": {
+          "walker": 0.5,
+          "runner": 0.3,
+          "brute": 0.2
+        },
+        "note": "brutes appear more often (3 head shots each)"
+      },
+      "8": {
+        "note": "a bigger horde guards the exit"
+      },
+      "10": {
+        "mix": {
+          "walker": 0.4,
+          "runner": 0.35,
+          "brute": 0.25
+        },
+        "note": "the last stand: the fastest, hungriest zombies yet"
+      }
+    }
   }
 }

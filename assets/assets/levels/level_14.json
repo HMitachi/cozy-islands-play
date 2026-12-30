@@ -26,5 +26,31 @@
   "scoring": {},
   "reward": {
     "coins": 100
+  },
+  "stages": {
+    "count": 8,
+    "coins_step": 15,
+    "grow": {
+      "moves": [
+        -1,
+        14
+      ],
+      "targets.gem_gold": [
+        1,
+        14
+      ],
+      "targets.animal_pig": [
+        1,
+        14
+      ]
+    },
+    "at": {
+      "2": {
+        "note": "more gems to collect in fewer moves"
+      },
+      "6": {
+        "note": "tight: count every move"
+      }
+    }
   }
 }
