@@ -61,9 +61,8 @@
     {
       "id": "garden",
       "name": "Cozy Garden Island",
-      "label": "Island 2 · Levels 4–8",
+      "label": "Island 2 · Levels 4–7",
       "levels": [
-        1,
         2,
         3,
         4,
@@ -105,7 +104,7 @@
     {
       "id": "starlight",
       "name": "Starlight Planet",
-      "label": "Island 3 · Levels 9–12",
+      "label": "Island 3 · Levels 8–11",
       "levels": [
         6,
         7,
@@ -148,7 +147,7 @@
     {
       "id": "island3",
       "name": "Atlantic City",
-      "label": "Island 4 · Levels 13–17",
+      "label": "Island 4 · Levels 12–16",
       "levels": [
         11,
         12,
@@ -192,7 +191,7 @@
     {
       "id": "island4",
       "name": "Cloud Kingdom",
-      "label": "Island 5 · Levels 18–21",
+      "label": "Island 5 · Levels 17–20",
       "levels": [
         16,
         20,
