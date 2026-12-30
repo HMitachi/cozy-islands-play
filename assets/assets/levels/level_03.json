@@ -6,7 +6,7 @@
   "instruction": "Grab the coins before time runs out. Diamonds are worth more. Avoid the storm clouds, whatever their colour!",
   "icon": "icon_coin",
   "params": {
-    "goal": 140,
+    "goal": 170,
     "seconds": 30,
     "direction": "down",
     "shell": "bubble_empty",
@@ -28,12 +28,12 @@
       "money_diamond": 5
     },
     "bad": "bubble_grumpy",
-    "badPenalty": 25,
+    "badPenalty": 5,
     "spawnPerSecond": 1.4,
     "badChance": 0.3,
     "maxSeconds": 35,
     "timePerTreasure": 0.5,
-    "timePerBad": 3,
+    "timePerBad": 2,
     "fallSpeed": 1.0,
     "bubbleScale": 1.0,
     "sway": 10,
@@ -50,17 +50,13 @@
     "count": 10,
     "coins_step": 10,
     "grow": {
-      "goal": [
-        5,
-        185
-      ],
       "badChance": [
         0.0167,
         0.45
       ],
       "spawnPerSecond": [
-        0.1,
-        2.2
+        0.3,
+        4.1
       ],
       "fallSpeed": [
         0.1,
@@ -74,7 +70,8 @@
     "at": {
       "2": {
         "note": "Faster, smaller bubbles",
-        "bubbleScale": 0.95
+        "bubbleScale": 0.95,
+        "goal": 180
       },
       "3": {
         "note": "Red storm clouds join in",
@@ -83,12 +80,13 @@
           "bubble_grumpy_black",
           "bubble_grumpy_white",
           "bubble_grumpy_red"
-        ]
+        ],
+        "goal": 185
       },
       "4": {
-        "note": "The clock no longer refills",
+        "note": "Busier skies",
         "bubbleScale": 0.857,
-        "timePerTreasure": 0
+        "goal": 140
       },
       "5": {
         "note": "Golden storm clouds: look before you tap",
@@ -98,27 +96,33 @@
           "bubble_grumpy_white",
           "bubble_grumpy_red",
           "bubble_grumpy_gold"
-        ]
+        ],
+        "goal": 130
       },
       "6": {
         "note": "Bubbles sway wider",
-        "bubbleScale": 0.774
+        "bubbleScale": 0.774,
+        "goal": 120
       },
       "7": {
         "note": "More storm clouds",
-        "bubbleScale": 0.735
+        "bubbleScale": 0.735,
+        "goal": 110
       },
       "8": {
         "note": "Faster still",
-        "bubbleScale": 0.698
+        "bubbleScale": 0.698,
+        "goal": 95
       },
       "9": {
-        "note": "Busier skies",
-        "bubbleScale": 0.663
+        "note": "Even busier skies",
+        "bubbleScale": 0.663,
+        "goal": 85
       },
       "10": {
         "note": "The final storm",
-        "bubbleScale": 0.63
+        "bubbleScale": 0.63,
+        "goal": 70
       }
     }
   }
