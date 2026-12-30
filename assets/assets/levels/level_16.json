@@ -7,6 +7,7 @@
   "icon": "icon_coin",
   "params": {
     "coinsPerWord": 5,
+    "shuffle": true,
     "rounds": [
       {
         "letters": "SEAT",
