@@ -3,11 +3,9 @@
     {
       "id": "outbreak",
       "name": "Zombie City",
-      "label": "Island 1 · Levels 1–3",
+      "label": "Island 1 · Levels 1–1",
       "levels": [
-        17,
-        18,
-        19
+        23
       ],
       "theme": "garden",
       "mapBackground": "bg_outbreak_map",
@@ -61,7 +59,7 @@
     {
       "id": "garden",
       "name": "Cozy Garden Island",
-      "label": "Island 2 · Levels 4–6",
+      "label": "Island 2 · Levels 2–4",
       "levels": [
         2,
         3,
@@ -104,7 +102,7 @@
     {
       "id": "starlight",
       "name": "Starlight Planet",
-      "label": "Island 3 · Levels 7–10",
+      "label": "Island 3 · Levels 5–8",
       "levels": [
         6,
         7,
@@ -148,7 +146,7 @@
     {
       "id": "island3",
       "name": "Atlantic City",
-      "label": "Island 4 · Levels 11–15",
+      "label": "Island 4 · Levels 9–13",
       "levels": [
         11,
         12,
@@ -193,7 +191,7 @@
     {
       "id": "island4",
       "name": "Cloud Kingdom",
-      "label": "Island 5 · Levels 16–18",
+      "label": "Island 5 · Levels 14–16",
       "levels": [
         16,
         20,
