@@ -84,5 +84,1179 @@
   },
   "reward": {
     "coins": 50
+  },
+  "stages": {
+    "count": 10,
+    "coins_step": 10,
+    "at": {
+      "2": {
+        "size": 3,
+        "tiles": [
+          [
+            {
+              "t": "source",
+              "r": 3,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "t",
+              "r": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 1
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "target",
+              "r": 0,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 2
+            }
+          ]
+        ]
+      },
+      "3": {
+        "note": "Bigger board: 4×4",
+        "size": 4,
+        "tiles": [
+          [
+            {
+              "t": "curve",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "source",
+              "r": 1,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 1
+            },
+            {
+              "t": "curve",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "straight",
+              "r": 1
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "target",
+              "r": 2,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "straight",
+              "r": 1
+            }
+          ]
+        ]
+      },
+      "4": {
+        "note": "Watch out for three-way pieces",
+        "size": 4,
+        "tiles": [
+          [
+            {
+              "t": "source",
+              "r": 0,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "t",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 1
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 1
+            },
+            {
+              "t": "target",
+              "r": 1,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 2
+            }
+          ]
+        ]
+      },
+      "5": {
+        "note": "5×5 board",
+        "size": 5,
+        "tiles": [
+          [
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "source",
+              "r": 3,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 0
+            }
+          ],
+          [
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 1
+            },
+            {
+              "t": "t",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 1
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "target",
+              "r": 1,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 2
+            }
+          ]
+        ]
+      },
+      "6": {
+        "size": 5,
+        "tiles": [
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "source",
+              "r": 1,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 3
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "straight",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "t",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "t",
+              "r": 2,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 0
+            },
+            {
+              "t": "target",
+              "r": 1,
+              "solved": 1
+            }
+          ]
+        ]
+      },
+      "7": {
+        "note": "A longer stream",
+        "size": 5,
+        "tiles": [
+          [
+            {
+              "t": "t",
+              "r": 3
+            },
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 3
+            },
+            {
+              "t": "source",
+              "r": 0,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 2
+            },
+            {
+              "t": "t",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "straight",
+              "r": 0,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "t",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 1
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "target",
+              "r": 0,
+              "solved": 0
+            },
+            {
+              "t": "t",
+              "r": 1
+            },
+            {
+              "t": "t",
+              "r": 0
+            }
+          ]
+        ]
+      },
+      "8": {
+        "note": "6×6 board",
+        "size": 6,
+        "tiles": [
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "straight",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "source",
+              "r": 1,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 1
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 1
+            },
+            {
+              "t": "straight",
+              "r": 1
+            },
+            {
+              "t": "curve",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "t",
+              "r": 3,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 2
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 2
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "straight",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 1
+            },
+            {
+              "t": "t",
+              "r": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 3
+            },
+            {
+              "t": "straight",
+              "r": 3,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 1
+            },
+            {
+              "t": "target",
+              "r": 2,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            }
+          ]
+        ]
+      },
+      "9": {
+        "size": 6,
+        "tiles": [
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "straight",
+              "r": 3,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "source",
+              "r": 0,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 0
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "curve",
+              "r": 1
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 1
+            }
+          ],
+          [
+            {
+              "t": "t",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 2
+            },
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 1
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "target",
+              "r": 2,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "straight",
+              "r": 0
+            }
+          ]
+        ]
+      },
+      "10": {
+        "note": "The longest stream",
+        "size": 6,
+        "tiles": [
+          [
+            {
+              "t": "curve",
+              "r": 1
+            },
+            {
+              "t": "t",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "source",
+              "r": 1,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 0,
+              "solved": 3
+            },
+            {
+              "t": "straight",
+              "r": 3,
+              "solved": 0
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "straight",
+              "r": 2
+            },
+            {
+              "t": "straight",
+              "r": 0,
+              "solved": 1
+            },
+            {
+              "t": "t",
+              "r": 2,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 1
+            }
+          ],
+          [
+            {
+              "t": "straight",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 3
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            },
+            {
+              "t": "straight",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 3
+            },
+            {
+              "t": "t",
+              "r": 0,
+              "solved": 2
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 3
+            },
+            {
+              "t": "curve",
+              "r": 2
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "t",
+              "r": 0
+            },
+            {
+              "t": "curve",
+              "r": 3,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 1,
+              "solved": 0
+            }
+          ],
+          [
+            {
+              "t": "curve",
+              "r": 2
+            },
+            {
+              "t": "t",
+              "r": 1
+            },
+            {
+              "t": "straight",
+              "r": 3
+            },
+            {
+              "t": "t",
+              "r": 2
+            },
+            {
+              "t": "target",
+              "r": 2,
+              "solved": 2
+            },
+            {
+              "t": "curve",
+              "r": 2,
+              "solved": 1
+            }
+          ]
+        ]
+      }
+    }
   }
 }
