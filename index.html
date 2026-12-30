@@ -5,42 +5,40 @@
   <base href="/cozy-islands-play/">
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Cozy Islands: a relaxing casual puzzle game. Every level is a different little puzzle.">
+  <meta name="description" content="Cozy Islands: a relaxing casual puzzle game. Every island is full of different little games.">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Cozy Islands">
-  <meta name="theme-color" content="#F3C9A5">
+  <meta name="theme-color" content="#0E2A2E">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
   <title>Cozy Islands</title>
   <style>
+    @font-face { font-family: "Fredoka"; src: url("assets/assets/fonts/Fredoka.ttf"); font-display: swap; }
     html, body { margin: 0; height: 100%; background: #241812; }
-    /* Shown at once while the game downloads; removed on Flutter's first frame. */
+    /* Shown at once while the game downloads; removed on Flutter's first frame (which shows the same picture). */
     #splash {
-      position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      background: linear-gradient(180deg, #F6D5B8 0%, #F3C9A5 45%, #9FCB7A 100%);
-      font-family: "Trebuchet MS", "Segoe UI", sans-serif; color: #5A3418;
+      position: fixed; inset: 0; margin: 0 auto; max-width: 480px; display: flex; flex-direction: column; align-items: center;
+      background: #0E2A2E url("splash.jpg") center / cover no-repeat;
+      font-family: "Fredoka", "Trebuchet MS", "Segoe UI", sans-serif; color: #FFF3DF;
       transition: opacity .35s ease;
     }
-    #splash h1 { margin: 0 0 6px; font-size: 34px; letter-spacing: .5px; text-shadow: 0 2px 0 #FFF3DF; }
-    #splash p { margin: 18px 0 0; font-size: 16px; opacity: .85; }
-    #splash .island { font-size: 64px; animation: bob 1.6s ease-in-out infinite; }
-    #splash .bar { width: 180px; height: 10px; margin-top: 18px; border-radius: 6px; background: #FFF3DF; overflow: hidden;
-      box-shadow: inset 0 1px 2px rgba(90,52,24,.35); }
+    #splash h1 { margin: 15vh 0 0; font-size: 46px; font-weight: 700; letter-spacing: .5px;
+      -webkit-text-stroke: 7px #5A3418; paint-order: stroke fill; text-shadow: 0 4px 8px rgba(60,30,10,.45); }
+    #splash .bar { position: absolute; bottom: 9vh; width: 180px; height: 10px; border-radius: 6px; background: rgba(255,243,223,.85); overflow: hidden;
+      box-shadow: 0 1px 4px rgba(0,0,0,.35); }
     #splash .bar::after { content: ""; display: block; width: 40%; height: 100%; border-radius: 6px;
       background: linear-gradient(90deg, #E9A23B, #D9622B); animation: slide 1.2s ease-in-out infinite; }
-    @keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
     @keyframes slide { 0% { transform: translateX(-100%) } 100% { transform: translateX(250%) } }
+    @media (prefers-reduced-motion: reduce) { #splash .bar::after { animation: none; width: 100%; } }
   </style>
 </head>
 <body>
   <div id="splash">
-    <div class="island">🏝️</div>
     <h1>Cozy Islands</h1>
     <div class="bar"></div>
-    <p>Getting the islands ready…</p>
   </div>
   <script>
     window.addEventListener('flutter-first-frame', function () {
