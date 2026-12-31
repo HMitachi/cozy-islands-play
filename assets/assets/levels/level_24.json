@@ -3,7 +3,7 @@
   "world": "outbreak",
   "mechanic": "sniper",
   "title": "Rooftop Guardian",
-  "instruction": "Guard the streets from a rooftop. Drag to aim, pinch or tap + to look through the scope, tap Fire. Head shots count double. Coins and diamonds buy guns, parts, ammo and night goggles.",
+  "instruction": "Guard the streets from a rooftop. Drag to aim, tap Fire; the zoom window shows the crosshair up close (slider on the left). Head shots count double. Coins and diamonds buy guns, parts, ammo and night goggles.",
   "icon": "icon_coin",
   "params": {
     "act": "Act 1 · Old Town",
