@@ -105,7 +105,8 @@
     "walkers": [],
     "story": "Night shift, ward 4. The patients stopped screaming an hour ago. That is worse.",
     "bombPrice": 10,
-    "minePrice": 10
+    "minePrice": 10,
+    "kitPrice": 20
   },
   "scoring": {},
   "reward": {
